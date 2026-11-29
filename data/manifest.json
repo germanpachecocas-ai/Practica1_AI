@@ -1,0 +1,38 @@
+{
+  "seed": 42,
+  "candidatos_generados": 1300,
+  "duplicados_eliminados": 265,
+  "total_ejemplos": 1035,
+  "train": 650,
+  "validacion": 240,
+  "prueba": 145,
+  "split": "estratificado 650/240/145 sobre textos únicos, semilla 42; sin texto repetido entre particiones; prueba aislada en data/test.csv",
+  "etiquetado": "Yo generé el corpus con ayuda del asistente y asigné la etiqueta según la intención de cada plantilla; el 32% de los candidatos son casos limítrofes con superficie compartida y ruido irreducible declarado.",
+  "who_labeled": "Las etiquetas automáticas se generaron con ayuda del asistente; yo etiqueté manualmente 120 casos de dev.csv en 20 minutos: 60 ambiguos sin reglas escritas y 60 con un criterio (30 claros y 30 ambiguos). El acuerdo global fue 74.2% (kappa = 0.483); en la segunda muestra con criterio fue 83.3% (kappa = 0.667), con 100% en casos claros y 66.7% en ambiguos. Reporto los 31 desacuerdos como ruido del montaje.",
+  "tiempo_etiquetado": "La generación y el etiquetado automático tardaron menos de 1 minuto de cómputo; mis dos revisiones manuales tardaron 10 minutos cada una, 20 minutos en total.",
+  "revision_manual": {
+    "casos": 120,
+    "minutos": 20,
+    "acuerdo": 0.742,
+    "kappa": 0.483,
+    "desacuerdos": 31,
+    "archivos": ["outputs/revision_etiquetas.csv", "outputs/revision_etiquetas_2.csv"],
+    "criterio": "outputs/criterio_etiquetado.txt",
+    "segunda_muestra": {
+      "casos": 60,
+      "minutos": 10,
+      "acuerdo": 0.833,
+      "kappa": 0.667,
+      "desacuerdos": 10,
+      "casos_claros": 30,
+      "casos_ambiguos": 30,
+      "acuerdo_claros": 1.0,
+      "acuerdo_ambiguos": 0.667
+    }
+  },
+  "datos_personales": "Ninguno en entrenamiento, validación ni prueba: sin nombres, correos, teléfonos ni identificadores.",
+  "test_sha256": "e9d89e128d981641e345795dd90418a281c623a4b9e90a89ed61a554f84834c1",
+  "dev_sha256": "6721d429c31b9981aa63e12ecd4b6a2935efe3509989820f3c80e0571ea303e9",
+  "correccion_declarada": "La versión original quedó archivada en outputs/version_original/ porque tenía textos duplicados entre particiones; esta versión regenera el corpus sin duplicados.",
+  "reglas_uso": "data/test.csv solo se lee una vez desde scripts/final_test.py tras fijar modelo, calibración y umbral en validación."
+}

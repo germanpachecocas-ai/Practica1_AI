@@ -1,0 +1,9 @@
+{
+  "ejemplos_totales": 1035,
+  "textos_unicos": 1035,
+  "duplicados_eliminados": 265,
+  "clase_queja": 509,
+  "clase_consulta": 526,
+  "longitud_promedio_palabras": 8.034782608695652,
+  "ejemplos_ambigua_detectables": 60
+}

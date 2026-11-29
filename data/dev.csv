@@ -1,0 +1,891 @@
+id,text,label,origen,split
+ex-0066,¿Podrían decirme por qué mi pedido no enciende?,1,generado_por_plantilla,train
+ex-1122,"Si mi cuenta está mojado, ¿cómo obtener el manual?",0,generado_por_plantilla,train
+ex-0376,Solo pregunto: ¿por qué mi cuenta sigue rayado?,1,generado_por_plantilla,train
+ex-0971,"Me preocupa la garantía, ¿cuál es el detalle de compatibilidad?",0,generado_por_plantilla,train
+ex-1209,la cámara llegó abierto y pido una aclaración.,1,generado_por_plantilla,train
+ex-0113,"Siento confusión con el soporte, ¿cuál es el manual?",0,generado_por_plantilla,train
+ex-1068,La atención fue insuficiente y pido una aclaración.,1,generado_por_plantilla,train
+ex-0082,"mi pedido dañado, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0440,¿qué hago si la devolución no funciona?,0,generado_por_plantilla,train
+ex-0343,la impresora tardío desde hace una semana.,0,generado_por_plantilla,train
+ex-0762,No entiendo tiempo de respuesta: ¿me explican?,0,generado_por_plantilla,train
+ex-0218,el teléfono tardío desde hace una semana.,1,generado_por_plantilla,train
+ex-0199,sobre la garantía: dañado y sin novedades.,1,generado_por_plantilla,train
+ex-0909,la impresora tardío desde desde el primer día.,0,generado_por_plantilla,train
+ex-0758,el servicio con fallas y no acepto esto.,1,generado_por_plantilla,train
+ex-1173,consulta urgente: la entrega incompleto y necesito una solución.,1,generado_por_plantilla,train
+ex-0427,mi cuenta con fallas y no tengo respueta.,0,generado_por_plantilla,train
+ex-0011,No entiendo disponibilidad: ¿me explican?,0,generado_por_plantilla,train
+ex-0560,¿qué hago si el soporte no funciona?,0,generado_por_plantilla,train
+ex-0035,el microondas abierto desde desde el primer día.,0,generado_por_plantilla,train
+ex-0027,"la tablet se rompió y tiene un error, esperaba otra cosa.",1,generado_por_plantilla,train
+ex-0166,Me gustaría entender por qué la factura abierto.,1,generado_por_plantilla,train
+ex-0396,Consulta: ¿se puede hacer un pedido con efectivo?,0,generado_por_plantilla,train
+ex-0219,Solicité la cancelación de el cobro y todavía quiero una solución.,1,generado_por_plantilla,train
+ex-0586,Solo pregunto: ¿por qué la entrega sigue dañado?,1,generado_por_plantilla,train
+ex-0613,quiero saber el costo si hay un cobro extra.,0,generado_por_plantilla,train
+ex-0153,Nadie contesta mi mi cuenta después de dos días.,1,generado_por_plantilla,train
+ex-0497,Sobre mi solicitud: abierto y sin novedades.,0,generado_por_plantilla,train
+ex-0769,"No quiero quejarme, aunque el envío rayado desde desde el primer día.",1,generado_por_plantilla,train
+ex-0050,Sobre la entrega: tardío y sin novedades.,0,generado_por_plantilla,train
+ex-0244,La garantía no funciona y pido una aclaración..,1,generado_por_plantilla,train
+ex-0032,¿A qué hora puedo solicitar una devolución en el catálogo?,0,generado_por_plantilla,train
+ex-0339,el router rayado desde ayer.,1,generado_por_plantilla,train
+ex-0807,Me cobraron un cargo duplicado y esperaba otra cosa.,1,generado_por_plantilla,train
+ex-0775,Solicité la cancelación de el soporte y todavía quiero una solución.,1,generado_por_plantilla,train
+ex-0986,Hay un descuento que no aplicaron en mi factura y pido una aclaración.,1,generado_por_plantilla,train
+ex-1115,El servicio mojado y quiero una solución.,1,generado_por_plantilla,train
+ex-1069,¿Puedo obtener el manual en el catálogo?,0,generado_por_plantilla,train
+ex-0238,Sobre el envío: tardio y sin novedades.,0,generado_por_plantilla,train
+ex-0860,Seguimos sin mi solicitud y quisiera una respuesta.,1,generado_por_plantilla,train
+ex-0724,Sobre mi solicitud: dañado y sin novedades.,0,generado_por_plantilla,train
+ex-0963,Qué precio tiene bicicleta?,0,generado_por_plantilla,train
+ex-0443,Seguimos sin el soporte y quisiera una respuesta.,1,generado_por_plantilla,train
+ex-0106,"el router se rompió y tiene rayas, necesito un reembolso.",1,generado_por_plantilla,train
+ex-0400,"el soporte con fallas, ¿qué sigue?",1,generado_por_plantilla,train
+ex-0256,No entiendo política de devolución: ¿me explican?,0,generado_por_plantilla,train
+ex-0156,Quisiera saber manual sobre mi solicitud.,0,generado_por_plantilla,train
+ex-1153,Me gustaría conocer plazo de entrega antes de hacer un pedido.,0,generado_por_plantilla,train
+ex-0162,¿Cuánto tiempo más tengo que esperar la entrega?,1,generado_por_plantilla,train
+ex-0646,"Me parece insuficiente que mi pedido, requiero respuesta.",1,generado_por_plantilla,train
+ex-0536,Consulta: ¿se puede obtener el manual con el portal?,0,generado_por_plantilla,train
+ex-0940,¿Cuánto cuesta router?,0,generado_por_plantilla,train
+ex-0310,me gustaría entender por qué mi cuenta incompleto..,1,generado_por_plantilla,train
+ex-0282,Me comentan que mi solicitud rayado.,0,generado_por_plantilla,train
+ex-1166,Me comentan que mi cuenta dañado.,1,generado_por_plantilla,train
+ex-1199,mi cuenta abierto y no tengo respuesta.,1,generado_por_plantilla,train
+ex-0826,¿Cómo puedo hacer un pedido mi la entrega?,0,generado_por_plantilla,train
+ex-0810,"Me preocupa mi solicitud, ¿cuál es el detalle de manual?",0,generado_por_plantilla,train
+ex-0017,el telefono tiene un defecto y no acepto esto.,1,generado_por_plantilla,train
+ex-0220,Sobre la entrega: con fallas y sin novedades.,1,generado_por_plantilla,train
+ex-1014,Hay una comisión no anunciada en mi factura y voy a reportarlo.,1,generado_por_plantilla,train
+ex-0539,el paquete abierto desde hace una semana.,1,generado_por_plantilla,train
+ex-0506,"Buen día, ¿podrían indicarme la información sobre garantía?",0,generado_por_plantilla,train
+ex-1245,la silla dañado desde hace una semana.,1,generado_por_plantilla,train
+ex-0843,Nadie da una explicación mi mi cuenta después de una semana.,1,generado_por_plantilla,train
+ex-0934,la cafetera con fallas desde ayer..,1,generado_por_plantilla,train
+ex-0395,Me gustaría entender por qué el cobro rayado.,1,generado_por_plantilla,train
+ex-1265,me gustaría conocer política de devolución antes de obtener el manual.,0,generado_por_plantilla,train
+ex-1171,El servicio incompleto y quiero una solución.,1,generado_por_plantilla,train
+ex-1100,mi cuenta dañado y no tengo respueta.,0,generado_por_plantilla,train
+ex-0666,¿Es normal que la entrega esté dañado?,1,generado_por_plantilla,train
+ex-0868,Me cobraron un cargo duplicado y quiero una solución.,1,generado_por_plantilla,train
+ex-0555,Es pésima que nadie contesta sobre el cobro..,1,generado_por_plantilla,train
+ex-1025,¿Es normal que mi cuenta esté mojado?,1,generado_por_plantilla,train
+ex-0360,Quiero saber si la factura incluye cobertura.,0,generado_por_plantilla,train
+ex-0384,Me comentan que el soporte abierto.,0,generado_por_plantilla,train
+ex-0388,¿Cómo puedo activar la garantía mi mi solicitud?,0,generado_por_plantilla,train
+ex-1232,"el teléfono se rompió y tiene un ruido raro, quiero una solución.",1,generado_por_plantilla,train
+ex-1273,¿Dónde puedo pagar mi pedido?,0,generado_por_plantilla,train
+ex-0559,¿Qué hago si la garantía no enciende?,0,generado_por_plantilla,train
+ex-0694,Sobre el soporte: dañado y sin novedades.,1,generado_por_plantilla,train
+ex-0745,la laptop con fallas desde después de la actualización.,0,generado_por_plantilla,train
+ex-0154,"Me parece insuficiente que la factura, voy a reportarlo.",1,generado_por_plantilla,train
+ex-0445,Me comentan que la entrega dañado.,0,generado_por_plantilla,train
+ex-0100,quiero saber el costo si hay un descuento que no aplicaron.,0,generado_por_plantilla,train
+ex-0373,Me comentan que la entrega incompleto.,0,generado_por_plantilla,train
+ex-0596,"En caso de mi cuenta dañado, ¿cuál es el detalle de política de devolución?",0,generado_por_plantilla,train
+ex-0191,la silla con fallas desde ayer.,0,generado_por_plantilla,train
+ex-0829,la devolución con fallas y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0406,¿a qué hora puedo obtener el manual en el catálogo?,0,generado_por_plantilla,train
+ex-1067,la bicicleta tiene un error y voy a reportarlo.,1,generado_por_plantilla,train
+ex-1083,Me gustaría entender por qué mi pedido abierto.,1,generado_por_plantilla,train
+ex-0229,Consulta: ¿se puede pagar con transferencia?,0,generado_por_plantilla,train
+ex-0857,¿Cuál es el detalle de precio de el router?,0,generado_por_plantilla,train
+ex-0819,consulta urgente: mi solicitud mojado y necesito una solución.,1,generado_por_plantilla,train
+ex-0991,¿podrían decirme por qué la devolución no enciende?,1,generado_por_plantilla,train
+ex-0022,el monitor incompleto desde desde el primer día.,1,generado_por_plantilla,train
+ex-0056,"la suscripción se rompió y tiene un ruido raro, requiero respuesta.",1,generado_por_plantilla,train
+ex-0365,Sobre mi pedido: dañado y sin novedades.,0,generado_por_plantilla,train
+ex-0072,no entiendo cobertura: ¿me explican?,0,generado_por_plantilla,train
+ex-0172,¿Cuánto cuesta cámara?,0,generado_por_plantilla,train
+ex-1158,"No quiero quejarme, aunque el soporte mojado desde después de la actualización.",1,generado_por_plantilla,train
+ex-0899,Necesito información sobre política de devolución.,0,generado_por_plantilla,train
+ex-0316,Me comentan que mi pedido con fallas.,1,generado_por_plantilla,train
+ex-0261,"No quiero quejarme, aunque el cobro con fallas desde desde el primer día.",1,generado_por_plantilla,train
+ex-0655,Me comentan que mi pedido tardío.,1,generado_por_plantilla,train
+ex-0391,¿No deberían resolver la devolución sin costo?,1,generado_por_plantilla,train
+ex-0159,Me comentan que mi cuenta mojado.,1,generado_por_plantilla,train
+ex-0470,la silla tiene piezas sueltas y voy a reportarlo.,1,generado_por_plantilla,train
+ex-0943,"Me preocupa mi cuenta, ¿cuál es el detalle de tiempo de respuesta?",0,generado_por_plantilla,train
+ex-0880,Tengo una duda sobre precio de microondas..,0,generado_por_plantilla,train
+ex-0242,Quiero saber si mi pedido incluye tiempo de respuesta.,0,generado_por_plantilla,train
+ex-1234,la factura tardío y no tengo respuesta.,1,generado_por_plantilla,train
+ex-0690,"la devolución rayado, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0982,"No quiero quejarme, aunque el cobro abierto desde después de la actualización.",1,generado_por_plantilla,train
+ex-0938,el taladro mojado desde hace una semana.,0,generado_por_plantilla,train
+ex-0031,"No es una queja, pero el pedido llegó incompleto y nadie resuelve nada.",1,generado_por_plantilla,train
+ex-0393,¿Qué hago si mi pedido no conecta?,0,generado_por_plantilla,train
+ex-1097,es lenta que nadie responde sobre el soporte.,1,generado_por_plantilla,train
+ex-0919,"no quiero quejarme, aunque la entrega rayado desde hace una semana.",1,generado_por_plantilla,train
+ex-0439,el router rayado desde hace una semana.,0,generado_por_plantilla,train
+ex-1018,"Si la entrega está mojado, ¿cómo hacer un pedido?",0,generado_por_plantilla,train
+ex-0300,Consulta urgente: la entrega rayado y nesesito una solución.,1,generado_por_plantilla,train
+ex-0005,la garantía abierto y no tengo respuesta.,0,generado_por_plantilla,train
+ex-1082,"el microondas se rompió y tiene un golpe, necesito un reembolso..",1,generado_por_plantilla,train
+ex-0793,¿Puedo contactar soporte en la tienda?,0,generado_por_plantilla,train
+ex-0936,"Siento confusión con el envío, ¿cuál es el compatibilidad?",0,generado_por_plantilla,train
+ex-1193,"No es una queja, pero el taladro llegó dañado y nadie resuelve nada.",1,generado_por_plantilla,train
+ex-0078,Llevo desde ayer esperando la factura y nadie da una explicación.,1,generado_por_plantilla,train
+ex-0806,la tablet no enciende desde después de la actualización.,1,generado_por_plantilla,train
+ex-0881,"No es una queja, pero el silla llegó tardio y nadie contesta.",1,generado_por_plantilla,train
+ex-0594,¿Hay que seguir mi envío aunque la devolución esté tardío?,0,generado_por_plantilla,train
+ex-0862,¿Cuál es el detalle de plazo de entrega de la laptop?,0,generado_por_plantilla,train
+ex-0997,"Si la garantía está mojado, ¿cómo activar la garantía?",0,generado_por_plantilla,train
+ex-0294,"mi pedido incompleto, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0984,Me gustaría conocer costo de envío antes de hacer un pedido.,0,generado_por_plantilla,train
+ex-0062,mi solicitud con fallas y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0636,Necesito información sobre garantía..,0,generado_por_plantilla,train
+ex-1180,el microondas tiene un defecto y no acepto esto.,1,generado_por_plantilla,train
+ex-0411,¿Cuál es el detalle de tiempo de respuesta de el paquete?,0,generado_por_plantilla,train
+ex-0718,"la factura con fallas, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0665,sobre el cobroo: abierto y sin novedades.,0,generado_por_plantilla,train
+ex-0169,el cobro dañado y no tengo respuesta.,0,generado_por_plantilla,train
+ex-1288,Quiero saber si la factura incluye precio.,0,generado_por_plantilla,train
+ex-0748,La atención fue insuficiente y es inaceptable.,1,generado_por_plantilla,train
+ex-0824,"la tablet se rompió y tiene un ruido raro, pido una aclaración.",1,generado_por_plantilla,train
+ex-0715,"la impresora se rompió y tiene rayas, no acepto esto.",1,generado_por_plantilla,train
+ex-0215,Me comentan que mi solicitud con fallas.,1,generado_por_plantilla,train
+ex-0216,Qué horario tiene router?,0,generado_por_plantilla,train
+ex-0615,Quiero conocer manual para solicitar una devolución.,0,generado_por_plantilla,train
+ex-0524,me comentan que el cobro dañado.,0,generado_por_plantilla,train
+ex-0020,Quiero conocer cobertura para cancelar un pedido.,0,generado_por_plantilla,train
+ex-0933,"Tengo un problema con mi solicitud, ¿cómo cambiar mi dirección?",0,generado_por_plantilla,train
+ex-0094,Sobre la garantía: con fallas y sin novedades.,1,generado_por_plantilla,train
+ex-0350,"el soporte abierto, ¿qué sigue?",0,generado_por_plantilla,train
+ex-1242,"Me molesta no saber cobertura, ¿podrían decirme?",0,generado_por_plantilla,train
+ex-0272,Me gustaría entender por qué el envío tardío.,1,generado_por_plantilla,train
+ex-1277,"No quiero quejarme, aunque la garantía con fallas desde hace una semana.",1,generado_por_plantilla,train
+ex-0528,Consulta: ¿se puede obtener el manual con tarjeta?,0,generado_por_plantilla,train
+ex-0203,la entrega mojado y no tengo respuesta.,0,generado_por_plantilla,train
+ex-1228,"Me preocupa la garantía, ¿cuál es el detalle de manual?",0,generado_por_plantilla,train
+ex-0900,"Siento confusión con mi solicitud, ¿cuál es el política de devolución?",0,generado_por_plantilla,train
+ex-1227,la cámara mojado desde hace una semana.,1,generado_por_plantilla,train
+ex-0989,Solicité la cancelación de la devolución y todavía es inaceptable.,1,generado_por_plantilla,train
+ex-0672,Me cobraron un cargo duplicado y pido una aclaración.,1,generado_por_plantilla,train
+ex-0363,Sobre la garantía: incompleto y sin novedades.,1,generado_por_plantilla,train
+ex-0016,"Me preocupa mi solicitud, ¿cuál es el detalle de garantía?",0,generado_por_plantilla,train
+ex-0259,el monitor no funciona desde después de la actualización.,1,generado_por_plantilla,train
+ex-0013,"la entrega abierto, ¿qué sigue?",1,generado_por_plantilla,train
+ex-0104,la laptop tiene rayas y pido una aclaración.,1,generado_por_plantilla,train
+ex-0564,Consulta urgente: la factura tardío y necesito una solución.,1,generado_por_plantilla,train
+ex-0212,¿Puedo cambiar mi dirección en la tienda?,0,generado_por_plantilla,train
+ex-0522,mi solicitud mojado y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0291,Me gustaría conocer compatibilidad antes de cancelar un pedido.,0,generado_por_plantilla,train
+ex-0827,Me comentan que la factura abierto.,0,generado_por_plantilla,train
+ex-0566,el pedido incompleto desde ayer.,1,generado_por_plantilla,train
+ex-0333,"Me parece pésima que mi solicitud, voy a reportarlo.",1,generado_por_plantilla,train
+ex-0102,Consulta: ¿se puede activar la garantía con tarjeta?,0,generado_por_plantilla,train
+ex-0973,"me molesta no saber características, ¿podrían decirme?",0,generado_por_plantilla,train
+ex-0145,la silla tiene rayas y requiero respuesta.,1,generado_por_plantilla,train
+ex-1075,seguimos sin mi solicitud y quisiera una respuesta.,1,generado_por_plantilla,train
+ex-0901,¿Hay que solicitar una devolución aunque la garantía esté rayado?,0,generado_por_plantilla,train
+ex-0447,el teléfono rayado desde desde el primer día.,1,generado_por_plantilla,train
+ex-0608,Solo pregunto: ¿por qué la devolución sigue mojado?,1,generado_por_plantilla,train
+ex-1229,Quiero saber si mi solicitud incluye horario.,0,generado_por_plantilla,train
+ex-0760,"En caso de el cobro dañado, ¿cuál es el detalle de garantía?",0,generado_por_plantilla,train
+ex-0049,Sobre la devolución: mojado y sin novedades.,0,generado_por_plantilla,train
+ex-0280,Me comentan que el cobro incompleto.,1,generado_por_plantilla,train
+ex-0432,Me comentan que la factura dañado.,1,generado_por_plantilla,train
+ex-0939,Qué disponibilidad tiene cámara?,0,generado_por_plantilla,train
+ex-0740,la cafetera no carga desde hace una semana.,1,generado_por_plantilla,train
+ex-1043,Qué cobertura tiene pedido?,0,generado_por_plantilla,train
+ex-0046,sobre la garantía: con fallas y sin novedades..,0,generado_por_plantilla,train
+ex-0258,¿cuánto tiempo más tengo que esperar el soporte?,1,generado_por_plantilla,train
+ex-0187,Solicité la cancelación de mi cuenta y todavía quiero una solución.,1,generado_por_plantilla,train
+ex-0311,¿Podrían decirme por qué la factura no enciende?,1,generado_por_plantilla,train
+ex-1098,el router tiene rayas y requiero respuesta.,1,generado_por_plantilla,train
+ex-0129,"Si la entrega está rayado, ¿cómo solicitar una devolución?",0,generado_por_plantilla,train
+ex-0992,Sobre la devolución: abierto y sin novedades.,0,generado_por_plantilla,train
+ex-0235,Me comentan que mi solicitud dañado.,1,generado_por_plantilla,train
+ex-0047,Sobre mi solicitud: rayado y sin novedades.,1,generado_por_plantilla,train
+ex-0700,la cámara tardío desde desde el primer día.,0,generado_por_plantilla,train
+ex-1101,Quisiera saber plazo de entrega sobre mi pedido.,0,generado_por_plantilla,train
+ex-0374,"me parece incoherente que la garantía, pido una aclaración.",1,generado_por_plantilla,train
+ex-0018,Quiero saber el costo si hay un cobro extra.,0,generado_por_plantilla,train
+ex-1146,¿Podrían decirme por qué mi solicitud no carga?,1,generado_por_plantilla,train
+ex-0051,"Tengo un problema con mi cuenta, ¿cómo solicitar una devolución?",0,generado_por_plantilla,train
+ex-0334,la garantía mojado y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0720,"No quiero quejarme, aunque la devolución rayado desde después de la actualización.",1,generado_por_plantilla,train
+ex-0483,Me gustaría entender por qué la garantía con fallas..,1,generado_por_plantilla,train
+ex-0515,"la garantía incompleto, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0345,el router incompleto desde desde el primer día.,0,generado_por_plantilla,train
+ex-0656,Consulta: ¿se puede solicitar una devolución con efectivo?,0,generado_por_plantilla,train
+ex-0578,¿Es normal que el cobro esté tardio?,1,generado_por_plantilla,train
+ex-0757,el pedido tardío desde desde el primer día.,1,generado_por_plantilla,train
+ex-0790,el teléfono tiene piezas sueltas y requiero respuesta.,1,generado_por_plantilla,train
+ex-0424,"la cafetera se rompió y tiene piezas sueltas, requiero respueta.",1,generado_por_plantilla,train
+ex-0108,Me gustaría entender por qué mi cuenta tardío.,1,generado_por_plantilla,train
+ex-0184,"el teléfono se rompió y tiene un defecto, pido una aclaración.",1,generado_por_plantilla,train
+ex-1176,Quiero saber si la entrega incluye costo de envío.,0,generado_por_plantilla,train
+ex-0614,el taladro llegó mojado y es inaceptable.,1,generado_por_plantilla,train
+ex-0659,¿a qué hora puedo contactar soporte en la tienda?,0,generado_por_plantilla,train
+ex-0456,seguimos sin la devolución y quisiera una respuesta.,1,generado_por_plantilla,train
+ex-0588,"Si mi pedido está incompleto, ¿cómo activar la garantía?",0,generado_por_plantilla,train
+ex-0262,"la entrega dañado, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0935,Solicité la cancelación de mi cuenta y todavía voy a reportarlo.,1,generado_por_plantilla,train
+ex-0847,"Siento confusión con mi cuenta, ¿cuál es el características?",0,generado_por_plantilla,train
+ex-0917,"el taladro se rompió y tiene piezas sueltas, esperaba otra cosa.",1,generado_por_plantilla,train
+ex-0209,Quiero saber si el soporte incluye costo de envío.,0,generado_por_plantilla,train
+ex-1079,Solicité la cancelación de la garantía y todavía esperaba otra cosa.,1,generado_por_plantilla,train
+ex-0127,el microondas llegó dañado y necesito un reembolso.,1,generado_por_plantilla,train
+ex-0814,Me comentan que mi cuenta tardío.,1,generado_por_plantilla,train
+ex-1126,¿cuánto cuesta paquete?,0,generado_por_plantilla,train
+ex-0771,"el envío mojado, ¿qué sigue?",1,generado_por_plantilla,train
+ex-0249,No entiendo manual: ¿me explican?,0,generado_por_plantilla,train
+ex-0009,"En caso de la garantía abierto, ¿cuál es el detalle de disponibilidad?",0,generado_por_plantilla,train
+ex-1296,Sobre el cobro: mojado y sin novedades.,1,generado_por_plantilla,train
+ex-0702,Hay un cobroo extra en mi factura y requiero respuesta.,1,generado_por_plantilla,train
+ex-0004,¿Hay que cancelar un pedido aunque el cobro esté dañado?,0,generado_por_plantilla,train
+ex-1124,Sobre mi cuenta: dañado y sin novedades..,0,generado_por_plantilla,train
+ex-0947,"Tengo un problema con el cobro, ¿cómo contactar soporte?",0,generado_por_plantilla,train
+ex-0002,"Tengo un problema con el cobro, ¿cómo hacer un pedido?",0,generado_por_plantilla,train
+ex-0480,sobre mi cuenta: rayado y sin novedades.,0,generado_por_plantilla,train
+ex-0444,Me gustaría conocer manual antes de pagar.,0,generado_por_plantilla,train
+ex-0237,Me comentan que la entrega rayado.,0,generado_por_plantilla,train
+ex-1108,el teléfono llegó mojado y quiero una solución.,1,generado_por_plantilla,train
+ex-0227,Seguimos sin mi cuenta y quisiera una respuesta.,1,generado_por_plantilla,train
+ex-0298,¿hay que obtener el manual aunque la devolución esté rayado?,0,generado_por_plantilla,train
+ex-1077,Quisiera saber cobertura sobre la devolución.,0,generado_por_plantilla,train
+ex-0060,"Tengo un problema con la devolución, ¿cómo cancelar un pedido?",0,generado_por_plantilla,train
+ex-0328,Hay una comisión no anunciada en mi factura y no acepto esto.,1,generado_por_plantilla,train
+ex-0473,la devolución mojado y no tengo respueta.,1,generado_por_plantilla,train
+ex-0520,¿Hay que activar la garantía aunque la devolución esté incompleto?,0,generado_por_plantilla,train
+ex-0034,el cobroo incompleto y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0546,"el envío tardío, ¿qué sigue?",1,generado_por_plantilla,train
+ex-0884,¿Qué hago si mi cuenta no carga?,0,generado_por_plantilla,train
+ex-0224,el soporte abierto y no tengo respuesta..,1,generado_por_plantilla,train
+ex-0693,Quisiera saber costo de envío sobre mi cuenta.,0,generado_por_plantilla,train
+ex-1136,¿Es normal que mi pedido esté incompleto?,1,generado_por_plantilla,train
+ex-0193,mi pedido abierto y no tengo respuesta.,1,generado_por_plantilla,train
+ex-0150,Consulta: ¿se puede cambiar mi dirección con el portal?,0,generado_por_plantilla,train
+ex-0856,Quiero conocer características para obtener el manual.,0,generado_por_plantilla,train
+ex-0019,Me gustaría entender por qué la devolución con fallas.,1,generado_por_plantilla,train
+ex-0523,Recibí la factura de forma incorrecta y esperaba otra cosa.,1,generado_por_plantilla,train
+ex-0765,¿Cuánto tiempo más tengo que esperar la devolución?,1,generado_por_plantilla,train
+ex-1001,"Si mi cuenta está mojado, ¿cómo seguir mi envío?",0,generado_por_plantilla,train
+ex-0315,"No quiero quejarme, aunque la garantía abierto desde después de la actualización.",1,generado_por_plantilla,train
+ex-0286,Quiero conocer características para seguir mi envío.,0,generado_por_plantilla,train
+ex-0092,el cobro tardío y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0323,"mi pedido rayado, ¿qué sigue?",1,generado_por_plantilla,train
+ex-1118,el envío rayado y no tengo respuesta.,1,generado_por_plantilla,train
+ex-0033,¿Qué hago si el soporte no carga?,0,generado_por_plantilla,train
+ex-0535,"Me molesta no saber tiempo de respuesta, ¿podrían decirme?",0,generado_por_plantilla,train
+ex-0338,El servicio dañado y no acepto esto.,1,generado_por_plantilla,train
+ex-0461,Hay un descuento que no aplicaron en mi factura y esperaba otra cosa.,1,generado_por_plantilla,train
+ex-0239,¿Es normal que mi cuenta esté dañado?,1,generado_por_plantilla,train
+ex-0325,¿Cuánto cuesta teléfono?,0,generado_por_plantilla,train
+ex-0618,¿Hay que obtener el manual aunque el cobro esté con fallas?,0,generado_por_plantilla,train
+ex-1266,¿Hay que solicitar una devolución aunque mi cuenta esté mojado?,0,generado_por_plantilla,train
+ex-0489,¿Cuánto cuesta impresora?,0,generado_por_plantilla,train
+ex-0948,"Tengo un problema con la entrega, ¿cómo pagar?",0,generado_por_plantilla,train
+ex-0547,"Si la garantía está incompleto, ¿cómo activar la garantía?",0,generado_por_plantilla,train
+ex-0367,¿Cuánto tiempo más tengo que esperar la factura?,1,generado_por_plantilla,train
+ex-0124,Sobre la devolución: rayado y sin novedades.,0,generado_por_plantilla,train
+ex-0479,"Buen día, ¿podrían indicarme la información sobre manual?",0,generado_por_plantilla,train
+ex-0675,la cámara con fallas desde después de la actualización..,1,generado_por_plantilla,train
+ex-0463,la impresora tiene un ruido raro y no acepto esto.,1,generado_por_plantilla,train
+ex-1087,Sobre mi cuenta: rayado y sin novedades..,0,generado_por_plantilla,train
+ex-0070,"me parece mala que la entrega, requiero respuesta.",1,generado_por_plantilla,train
+ex-0752,¿Es normal que la factura esté mojado?,1,generado_por_plantilla,train
+ex-0307,"el cobro con fallas, ¿qué sigue?",1,generado_por_plantilla,train
+ex-0805,Tengo una duda sobre costo de envío de bicicleta..,0,generado_por_plantilla,train
+ex-0641,La garantía no enciende y esperaba otra cosa..,1,generado_por_plantilla,train
+ex-0942,El servicio dañado y voy a reportarlo.,1,generado_por_plantilla,train
+ex-0412,Me gustaría entender por qué el soporte tardio.,1,generado_por_plantilla,train
+ex-1152,"el soporte mojado, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0575,¿Hay que obtener el manual aunque la devolución esté dañado?,0,generado_por_plantilla,train
+ex-0951,"Siento confusión con la factura, ¿cuál es el garantía?",0,generado_por_plantilla,train
+ex-0382,¿Hay que cancelar un pedido aunque el soporte esté mojado?,0,generado_por_plantilla,train
+ex-1060,La garantía no funciona y necesito un reembolso.,1,generado_por_plantilla,train
+ex-0472,quiero conocer precio para cambiar mi dirección.,0,generado_por_plantilla,train
+ex-1096,Nadie responde mi la factura después de desde ayer.,1,generado_por_plantilla,train
+ex-0014,la suscripcion dañado desde después de la actualización.,1,generado_por_plantilla,train
+ex-0959,"el soporte tardío, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0705,"tengo un problema con el envío, ¿cómo obtener el manual?",0,generado_por_plantilla,train
+ex-0549,¿Puedo hacer un pedido en la app?,0,generado_por_plantilla,train
+ex-0612,"el cobro tardío, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0828,Consulta urgente: mi cuenta dañado y necesito una solución.,1,generado_por_plantilla,train
+ex-1231,"Tengo un problema con la garantía, ¿cómo solicitar una devolución?",0,generado_por_plantilla,train
+ex-0882,la silla tardío desde después de la actualización.,1,generado_por_plantilla,train
+ex-0840,me comentan que la entrega rayado.,0,generado_por_plantilla,train
+ex-0931,¿Dónde puedo solicitar una devolución el envío?,0,generado_por_plantilla,train
+ex-0267,"Me preocupa mi pedido, ¿cuál es el detalle de garantía?",0,generado_por_plantilla,train
+ex-0080,¿Es normal que la devolución esté rayado?,1,generado_por_plantilla,train
+ex-0541,¿Cómo puedo solicitar una devolución mi mi solicitud?,0,generado_por_plantilla,train
+ex-0572,Quiero conocer cobertura para activar la garantía.,0,generado_por_plantilla,train
+ex-0077,"Me molesta no saber disponibilidad, ¿podrían decirme?",0,generado_por_plantilla,train
+ex-0312,¿Cuál es el detalle de manual de el teléfono?,0,generado_por_plantilla,train
+ex-0526,"Siento confusión con mi cuenta, ¿cuál es el disponibilidad?",0,generado_por_plantilla,train
+ex-1116,la bicicleta tiene un defecto y quiero una solución.,1,generado_por_plantilla,train
+ex-1009,sobre la entrega: mojado y sin novedades.,0,generado_por_plantilla,train
+ex-1078,quiero saber si la factura incluye garantía.,0,generado_por_plantilla,train
+ex-0438,el envío incompleto y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0977,Solo pregunto: ¿por qué mi solicitud sigue dañado?,1,generado_por_plantilla,train
+ex-0109,la suscripción no funciona desde desde el primer día.,1,generado_por_plantilla,train
+ex-0419,"mi solicitud incompleto, ¿qué sigue?",1,generado_por_plantilla,train
+ex-1189,Solo pregunto: ¿por qué la devolución sigue con fallas?,1,generado_por_plantilla,train
+ex-0691,¿Cuánto cuesta pedido?,0,generado_por_plantilla,train
+ex-1065,El servicio tardio y quiero una solución.,1,generado_por_plantilla,train
+ex-0098,"no es una queja, pero el impresora llegó rayado y nadie responde.",1,generado_por_plantilla,train
+ex-1260,¿Hay que pagar aunque el envío esté incompleto?,0,generado_por_plantilla,train
+ex-1274,me gustaría conocer garantía antes de obtener el manual.,0,generado_por_plantilla,train
+ex-1214,sobre la garantía: incompleto y sin novedades.,1,generado_por_plantilla,train
+ex-0122,el envío tardío y no tengo respuesta.,1,generado_por_plantilla,train
+ex-0081,Sobre mi cuenta: rayado y sin novedades.,1,generado_por_plantilla,train
+ex-0764,la tablet no carga desde desde el primer día.,1,generado_por_plantilla,train
+ex-0330,"No es una queja, pero el bicicleta llegó tardío y nadie responde..",1,generado_por_plantilla,train
+ex-0872,¿A qué hora puedo seguir mi envío en la app?,0,generado_por_plantilla,train
+ex-0297,seguimos sin el cobro y quisiera una respuesta.,1,generado_por_plantilla,train
+ex-0204,"me molesta no saber manual, ¿podrían decirme?",0,generado_por_plantilla,train
+ex-0402,"Me preocupa mi cuenta, ¿cuál es el detalle de características?",0,generado_por_plantilla,train
+ex-0995,"Tengo un problema con la factura, ¿cómo obtener el manual?",0,generado_por_plantilla,train
+ex-0048,¿no deberían resolver el envío sin costo?,1,generado_por_plantilla,train
+ex-0525,Me comentan que la devolución rayado.,0,generado_por_plantilla,train
+ex-0852,"la garantía dañado, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0768,"Me preocupa la devolución, ¿cuál es el detalle de disponibilidad?",0,generado_por_plantilla,train
+ex-0551,el paquete tiene un error y es inaceptable.,1,generado_por_plantilla,train
+ex-1064,la garantía rayado y no tengo respuesta.,1,generado_por_plantilla,train
+ex-1036,mi solicitud incompleto y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0962,la impresora tiene un golpe y quiero una solución.,1,generado_por_plantilla,train
+ex-1236,Quiero conocer política de devolución para hacer un pedido.,0,generado_por_plantilla,train
+ex-1175,"el teléfono se rompió y tiene rayas, voy a reportarlo.",1,generado_por_plantilla,train
+ex-1191,"la suscripción se rompió y tiene piezas sueltas, es inaceptable.",1,generado_por_plantilla,train
+ex-1055,"Si la devolución está mojado, ¿cómo obtener el manual?",0,generado_por_plantilla,train
+ex-0679,"mi pedido con fallas, ¿qué sigue?",0,generado_por_plantilla,train
+ex-1011,Quiero conocer costo de envío para contactar soporte.,0,generado_por_plantilla,train
+ex-0331,Quiero saber el costo si hay un monto incorrecto.,0,generado_por_plantilla,train
+ex-0721,el router rayado desde desde el primer día.,0,generado_por_plantilla,train
+ex-0211,"la factura dañado, ¿qué sigue?",1,generado_por_plantilla,train
+ex-1182,Sobre el cobro: con fallas y sin novedades..,0,generado_por_plantilla,train
+ex-0781,¿Podrían decirme por qué la devolución no enciende?,1,generado_por_plantilla,train
+ex-1263,"me parece insuficiente que mi solicitud, voy a reportarlo.",1,generado_por_plantilla,train
+ex-0275,mi pedido con fallas y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0791,"siento confusión con mi solicitud, ¿cuál es el compatibilidad?",0,generado_por_plantilla,train
+ex-0776,Necesito información sobre precio.,0,generado_por_plantilla,train
+ex-0177,La garantía no carga y pido una aclaración.,1,generado_por_plantilla,train
+ex-0241,la factura abierto y no tengo respuesta.,1,generado_por_plantilla,train
+ex-0430,"si mi pedido está incompleto, ¿cómo seguir mi envío?",0,generado_por_plantilla,train
+ex-0627,"Me parece decepcionante que la factura, esperaba otra cosa.",1,generado_por_plantilla,train
+ex-0039,Es pésima que nadie resuelve nada sobre la entrega.,1,generado_por_plantilla,train
+ex-0303,Tengo una duda sobre manual de monitor.,0,generado_por_plantilla,train
+ex-0090,el soporte rayado y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0157,¿Dónde puedo solicitar una devolución la garantía?,0,generado_por_plantilla,train
+ex-0945,el router con fallas desde después de la actualización.,0,generado_por_plantilla,train
+ex-1062,¿Qué hago si la entrega no funciona?,0,generado_por_plantilla,train
+ex-0304,la factura rayado y no tengo respuesta.,1,generado_por_plantilla,train
+ex-1091,"Buen día, ¿podrían indicarme la informacion sobre cobertura?",0,generado_por_plantilla,train
+ex-1002,¿Dónde puedo contactar soporte el envío?,0,generado_por_plantilla,train
+ex-0295,Hay un cargo duplicado en mi factura y pido una aclaración.,1,generado_por_plantilla,train
+ex-0798,"el soporte rayado, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0340,La atención fue decepcionante y es inaceptable.,1,generado_por_plantilla,train
+ex-0147,¿Qué hago si la devolución no funciona?,0,generado_por_plantilla,train
+ex-1207,"No es una queja, pero el telefono llegó mojado y nadie da una explicación.",1,generado_por_plantilla,train
+ex-0063,¿Puedo cambiar mi dirección en sucursales?,0,generado_por_plantilla,train
+ex-0010,el teléfono no enciende desde después de la actualización.,1,generado_por_plantilla,train
+ex-0263,el router con fallas desde hace una semana..,0,generado_por_plantilla,train
+ex-0138,Me cobraron un descuento que no aplicaron y pido una aclaración.,1,generado_por_plantilla,train
+ex-0850,Solo pregunto: ¿por qué mi cuenta sigue abierto?,1,generado_por_plantilla,train
+ex-0964,¿Qué hago si el envío no conecta?,0,generado_por_plantilla,train
+ex-0595,"Me parece confusa que la devolución, quiero una solución.",1,generado_por_plantilla,train
+ex-0699,"No es una queja, pero el silla llegó dañado y nadie responde.",1,generado_por_plantilla,train
+ex-1269,Me gustaría entender por qué el cobro dañado..,1,generado_por_plantilla,train
+ex-0271,Es confusa que nadie da una explicación sobre mi pedido.,1,generado_por_plantilla,train
+ex-1219,¿es normal que la devolución esté rayado?,1,generado_por_plantilla,train
+ex-0289,¿No deberían resolver mi solicitud sin costo?,1,generado_por_plantilla,train
+ex-1114,"En caso de la devolución con fallas, ¿cuál es el detalle de compatibilidad?",0,generado_por_plantilla,train
+ex-0125,"me parece insuficiente que mi solicitud, no acepto esto.",1,generado_por_plantilla,train
+ex-0326,¿Cómo puedo cambiar mi dirección mi el soporte?,0,generado_por_plantilla,train
+ex-1131,"la impresora se rompió y tiene un ruido raro, no acepto esto..",1,generado_por_plantilla,train
+ex-1147,¿puedo cambiar mi dirección en sucursales?,0,generado_por_plantilla,train
+ex-0403,la entrega rayado y no tengo respuesta..,1,generado_por_plantilla,train
+ex-0305,"Me preocupa mi cuenta, ¿cuál es el detalle de manual?",0,generado_por_plantilla,train
+ex-0629,el teléfono con fallas desde desde el primer día.,1,generado_por_plantilla,train
+ex-1248,"Siento confusión con mi solicitud, ¿cuál es el garantía?",0,generado_por_plantilla,train
+ex-1293,¿Cuánto cuesta bicicleta?,0,generado_por_plantilla,train
+ex-0460,"mi cuenta con fallas, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0518,Nadie da una explicación mi la garantía después de desde ayer.,1,generado_por_plantilla,train
+ex-0385,Sobre mi cuenta: dañado y sin novedades.,1,generado_por_plantilla,train
+ex-0264,"Siento confusión con mi solicitud, ¿cuál es el precio?",0,generado_por_plantilla,train
+ex-0251,la laptop rayado desde hace una semana.,1,generado_por_plantilla,train
+ex-0059,Quiero saber el costo si hay un descuento que no aplicaron.,0,generado_por_plantilla,train
+ex-1186,"la devolución tardío, ¿qué sigue?",1,generado_por_plantilla,train
+ex-0377,¿Podrían decirme por qué el soporte no carga?,1,generado_por_plantilla,train
+ex-0688,me comentan que el soporte mojado.,0,generado_por_plantilla,train
+ex-0097,Recibí el envío de forma incorrecta y necesito un reembolso.,1,generado_por_plantilla,train
+ex-0045,Me gustaría conocer manual antes de seguir mi envío.,0,generado_por_plantilla,train
+ex-0196,"mi solicitud tardío, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0318,el pedido tiene un golpe y quiero una solución.,1,generado_por_plantilla,train
+ex-0623,solo pregunto: ¿por qué la devolución sigue con fallas?,1,generado_por_plantilla,train
+ex-0804,"No es una queja, pero el cámara llegó dañado y nadie se comunica.",1,generado_por_plantilla,train
+ex-0645,Me comentan que la garantía rayado.,1,generado_por_plantilla,train
+ex-0961,hay un monto incorrecto en mi factura y pido una aclaración.,1,generado_por_plantilla,train
+ex-0144,¿A qué hora puedo hacer un pedido en el catálogo?,0,generado_por_plantilla,train
+ex-1181,¿podrían decirme por qué el envío no conecta?,1,generado_por_plantilla,train
+ex-0876,el monitor dañado desde ayer.,1,generado_por_plantilla,train
+ex-1215,"Siento confusión con el soporte, ¿cuál es el compatibilidad?",0,generado_por_plantilla,train
+ex-1033,¿Hay que pagar aunque la factura esté dañado?,0,generado_por_plantilla,train
+ex-0356,Me gustaría conocer precio antes de pagar..,0,generado_por_plantilla,train
+ex-0767,Me cobraron un descuento que no aplicaron y voy a reportarlo.,1,generado_por_plantilla,train
+ex-0739,¿es normal que la devolución esté con fallas?,1,generado_por_plantilla,train
+ex-0134,"Tengo un problema con mi pedido, ¿cómo hacer un pedido?",0,generado_por_plantilla,train
+ex-0624,¿Cuál es el detalle de política de devolución de el paquete?,0,generado_por_plantilla,train
+ex-0149,Me comentan que mi solicitud tardío.,1,generado_por_plantilla,train
+ex-0206,Sobre mi cuenta: tardío y sin novedades.,0,generado_por_plantilla,train
+ex-0574,Consulta urgente: mi pedido mojado y necesito una solución.,1,generado_por_plantilla,train
+ex-0426,Qué tiempo de respuesta tiene suscripcion?,0,generado_por_plantilla,train
+ex-0904,la cafetera tiene un error y pido una aclaración..,1,generado_por_plantilla,train
+ex-0501,"el envío incompleto, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0733,el microondas dañado desde después de la actualización.,1,generado_por_plantilla,train
+ex-0878,¿Podrían decirme por qué la garantía no funciona?,1,generado_por_plantilla,train
+ex-0713,¿Cuánto tiempo más tengo que esperar el cobro?,1,generado_por_plantilla,train
+ex-1044,"Si mi cuenta está con fallas, ¿cómo contactar soporte?",0,generado_por_plantilla,train
+ex-0610,¿Cuánto tiempo más tengo que esperar el envío?,1,generado_por_plantilla,train
+ex-0669,Me comentan que la entrega abierto.,1,generado_por_plantilla,train
+ex-0065,"la bicicleta se rompió y tiene un golpe, es inaceptable..",1,generado_por_plantilla,train
+ex-0930,"En caso de mi pedido mojado, ¿cuál es el detalle de tiempo de respuesta?",0,generado_por_plantilla,train
+ex-1168,"Buen día, ¿podrían indicarme la informacion sobre tiempo de respuesta?",0,generado_por_plantilla,train
+ex-0832,Consulta urgente: el cobroo mojado y necesito una solución.,1,generado_por_plantilla,train
+ex-0585,la cámara tardio desde después de la actualización.,0,generado_por_plantilla,train
+ex-0707,El servicio mojado y pido una aclaración.,1,generado_por_plantilla,train
+ex-1239,"No quiero quejarme, aunque el soporte con fallas desde ayer.",1,generado_por_plantilla,train
+ex-0174,¿Dónde puedo cancelar un pedido mi pedido?,0,generado_por_plantilla,train
+ex-1135,"No quiero quejarme, aunque el cobro dañado desde ayer.",1,generado_por_plantilla,train
+ex-0591,"siento confusión con mi pedido, ¿cuál es el disponibilidad?",0,generado_por_plantilla,train
+ex-0782,la silla no funciona desde después de la actualización.,1,generado_por_plantilla,train
+ex-1154,¿Qué hago si la garantía no funciona?,0,generado_por_plantilla,train
+ex-1037,el taladro tardio desde después de la actualización.,0,generado_por_plantilla,train
+ex-0167,"En caso de la entrega abierto, ¿cuál es el detalle de precio?",0,generado_por_plantilla,train
+ex-0728,"No quiero quejarme, aunque la devolución tardío desde ayer.",1,generado_por_plantilla,train
+ex-0609,No entiendo horario: ¿me explican?,0,generado_por_plantilla,train
+ex-1086,¿cuánto cuesta suscripcion?,0,generado_por_plantilla,train
+ex-0231,la impresora rayado desde desde el primer día..,1,generado_por_plantilla,train
+ex-0168,Solicité la cancelación de el cobro y todavía no acepto esto.,1,generado_por_plantilla,train
+ex-1013,Me comentan que la garantía tardío.,0,generado_por_plantilla,train
+ex-0285,¿Cuál es el detalle de disponibilidad de la bicicleta?,0,generado_por_plantilla,train
+ex-0371,mi cuenta incompleto y no tengo respueta.,0,generado_por_plantilla,train
+ex-0133,Me comentan que la devolución con fallas.,0,generado_por_plantilla,train
+ex-0712,el taladro con fallas desde después de la actualización.,0,generado_por_plantilla,train
+ex-0123,¿Cuánto cuesta tablet?,0,generado_por_plantilla,train
+ex-0120,"No quiero quejarme, aunque la garantía con fallas desde desde el primer día.",1,generado_por_plantilla,train
+ex-0001,Qué horario tiene microondas?,0,generado_por_plantilla,train
+ex-0565,Solo pregunto: ¿por qué mi solicitud sigue mojado?,1,generado_por_plantilla,train
+ex-0638,"el taladro se rompió y tiene un error, quiero una solución.",1,generado_por_plantilla,train
+ex-0654,"No quiero quejarme, aunque mi pedido rayado desde hace una semana.",1,generado_por_plantilla,train
+ex-0118,Quisiera saber cobertura sobre mi solicitud.,0,generado_por_plantilla,train
+ex-0858,Sobre mi pedido: mojado y sin novedades.,0,generado_por_plantilla,train
+ex-0336,es decepcionante que nadie contesta sobre la devolución.,1,generado_por_plantilla,train
+ex-0990,"No quiero quejarme, aunque la devolución incompleto desde después de la actualización.",1,generado_por_plantilla,train
+ex-1163,Hay una comisión no anunciada en mi factura y necesito un reembolso.,1,generado_por_plantilla,train
+ex-0815,Consulta: ¿se puede cambiar mi dirección con transferencia?,0,generado_por_plantilla,train
+ex-0643,¿Podrían decirme por qué el envío no conecta?,1,generado_por_plantilla,train
+ex-0581,la garantía incompleto y no tengo respuesta.,1,generado_por_plantilla,train
+ex-0495,Quiero conocer política de devolución para pagar.,0,generado_por_plantilla,train
+ex-0197,¿Cuánto cuesta monitor?,0,generado_por_plantilla,train
+ex-0171,"No quiero quejarme, aunque la garantía incompleto desde desde el primer día.",1,generado_por_plantilla,train
+ex-0202,Seguimos sin la entrega y quisiera una respuesta.,1,generado_por_plantilla,train
+ex-0952,"si mi solicitud está rayado, ¿cómo cancelar un pedido?",0,generado_por_plantilla,train
+ex-0071,"Me parece decepcionante que la devolución, pido una aclaración.",1,generado_por_plantilla,train
+ex-0519,"Me preocupa la entrega, ¿cuál es el detalle de disponibilidad?",0,generado_por_plantilla,train
+ex-0464,"No es una queja, pero el tablet llegó con fallas y nadie da una explicación.",1,generado_por_plantilla,train
+ex-0410,el pedido con fallas desde desde el primer día.,0,generado_por_plantilla,train
+ex-0913,"Tengo un problema con mi solicitud, ¿cómo activar la garantía?",0,generado_por_plantilla,train
+ex-0496,¿Dónde puedo cancelar un pedido la devolución?,0,generado_por_plantilla,train
+ex-0920,la suscripción rayado desde después de la actualización.,1,generado_por_plantilla,train
+ex-0055,"Me molesta no saber garantía, ¿podrían decirme?",0,generado_por_plantilla,train
+ex-1120,"el envío con fallas, ¿qué sigue?",1,generado_por_plantilla,train
+ex-0364,"Me molesta no saber costo de envío, ¿podrían decirme?",0,generado_por_plantilla,train
+ex-0329,"Tengo un problema con el cobro, ¿cómo pagar?",0,generado_por_plantilla,train
+ex-0510,Consulta: ¿se puede cancelar un pedido con tarjeta?,0,generado_por_plantilla,train
+ex-0155,mi cuenta dañado y no tengo respuesta..,0,generado_por_plantilla,train
+ex-0928,"En caso de mi cuenta rayado, ¿cuál es el detalle de horario?",0,generado_por_plantilla,train
+ex-0003,Nadie da una explicación mi el envío después de más de una semana.,1,generado_por_plantilla,train
+ex-0570,¿Hay que cambiar mi dirección aunque la factura esté tardío?,0,generado_por_plantilla,train
+ex-0146,Seguimos sin el envío y quisiera una respuesta.,1,generado_por_plantilla,train
+ex-0482,"No es una queja, pero el silla llegó tardío y nadie da una explicación.",1,generado_por_plantilla,train
+ex-0132,¿Dónde puedo cambiar mi dirección la garantía?,0,generado_por_plantilla,train
+ex-0587,Me gustaría entender por qué el cobro tardio.,1,generado_por_plantilla,train
+ex-0616,Recibí mi cuenta de forma incorrecta y es inaceptable.,1,generado_por_plantilla,train
+ex-0007,¿Puedo solicitar una devolución en sucursales?,0,generado_por_plantilla,train
+ex-1071,Me gustaría entender por qué el soporte con fallas.,1,generado_por_plantilla,train
+ex-0562,¿Cuánto tiempo más tengo que esperar mi pedido?,1,generado_por_plantilla,train
+ex-1057,Me comentan que el cobro con fallas.,0,generado_por_plantilla,train
+ex-1144,mi cuenta rayado y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0028,"la bicicleta se rompió y tiene un golpe, necesito un reembolso.",1,generado_por_plantilla,train
+ex-0064,Me gustaría entender por qué mi pedido rayado.,1,generado_por_plantilla,train
+ex-0801,"No quiero quejarme, aunque mi solicitud rayado desde después de la actualización.",1,generado_por_plantilla,train
+ex-0324,Me gustaría entender por qué la entrega con fallas.,1,generado_por_plantilla,train
+ex-1250,la entrega rayado y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0308,la cámara dañado desde ayer.,1,generado_por_plantilla,train
+ex-1286,"el cobro rayado, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0266,Sobre la garantía: dañado y sin novedades.,1,generado_por_plantilla,train
+ex-0041,Es mala que nadie contesta sobre la factura.,1,generado_por_plantilla,train
+ex-0729,Consulta urgente: mi cuenta rayado y nesesito una solución.,1,generado_por_plantilla,train
+ex-0415,quiero saber si la entrega incluye características..,0,generado_por_plantilla,train
+ex-0093,"me preocupa el envío, ¿cuál es el detalle de compatibilidad?",0,generado_por_plantilla,train
+ex-0021,Es insuficiente que nadie da una explicación sobre mi solicitud.,1,generado_por_plantilla,train
+ex-1285,seguimos sin la factura y quisiera una respuesta..,1,generado_por_plantilla,train
+ex-0143,"En caso de la devolución mojado, ¿cuál es el detalle de precio?",0,generado_por_plantilla,train
+ex-1016,"No quiero quejarme, aunque el soporte incompleto desde después de la actualización.",1,generado_por_plantilla,train
+ex-0661,"Si el cobro está tardío, ¿cómo contactar soporte?",0,generado_por_plantilla,train
+ex-0179,Consulta urgente: mi cuenta incompleto y necesito una solución.,1,generado_por_plantilla,train
+ex-0314,la devolución mojado y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0091,"la cámara se rompió y tiene rayas, quiero una solución..",1,generado_por_plantilla,train
+ex-0787,Consulta urgente: la garantía abierto y necesito una solución.,1,generado_por_plantilla,train
+ex-0812,sobre el envío: incompleto y sin novedades.,0,generado_por_plantilla,train
+ex-0922,Me comentan que el envío mojado..,1,generado_por_plantilla,train
+ex-0926,La atención fue pésima y es inaceptable.,1,generado_por_plantilla,train
+ex-1220,la bicicleta con fallas desde después de la actualización.,0,generado_por_plantilla,train
+ex-0553,Nadie da una explicación mi mi pedido después de desde ayer..,1,generado_por_plantilla,train
+ex-0006,"Buen día, ¿podrían indicarme la información sobre características?",0,generado_por_plantilla,train
+ex-0648,¿Cuál es el detalle de precio de la cámara?,0,generado_por_plantilla,train
+ex-0503,Me comentan que el envío con fallas.,0,generado_por_plantilla,train
+ex-0270,Hay un cobro extra en mi factura y es inaceptable.,1,generado_por_plantilla,train
+ex-1021,Sobre la factura: rayado y sin novedades.,1,generado_por_plantilla,train
+ex-0471,"En caso de el cobro rayado, ¿cuál es el detalle de características?",0,generado_por_plantilla,train
+ex-0277,No entiendo precio: ¿me explican?,0,generado_por_plantilla,train
+ex-0321,¿Puedo cancelar un pedido en la app?,0,generado_por_plantilla,train
+ex-0835,"Me parece incoherente que la factura, es inaceptable.",1,generado_por_plantilla,train
+ex-0710,"No es una queja, pero el teléfono llegó con fallas y nadie resuelve nada.",1,generado_por_plantilla,train
+ex-0839,¿Hay que contactar soporte aunque mi solicitud esté rayado?,0,generado_por_plantilla,train
+ex-0069,Me cobraron un monto incorrecto y no acepto esto.,1,generado_por_plantilla,train
+ex-0903,¿No deberían resolver el cobro sin costo?,1,generado_por_plantilla,train
+ex-1105,"la factura rayado, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0245,No entiendo compatibilidad: ¿me explican?,0,generado_por_plantilla,train
+ex-1202,Necesito información sobre horario.,0,generado_por_plantilla,train
+ex-0036,Me cobraron un cobro extra y pido una aclaración.,1,generado_por_plantilla,train
+ex-0348,"Me preocupa el cobro, ¿cuál es el detalle de características?",0,generado_por_plantilla,train
+ex-0369,Sobre el cobro: mojado y sin novedades..,1,generado_por_plantilla,train
+ex-0756,la laptop tardío desde desde el primer día.,0,generado_por_plantilla,train
+ex-0250,¿Qué hago si la factura no enciende?,0,generado_por_plantilla,train
+ex-1076,¿A qué hora puedo cambiar mi dirección en sucursales?,0,generado_por_plantilla,train
+ex-0352,la entrega abierto y no tengo respuesta.,0,generado_por_plantilla,train
+ex-0716,Consulta urgente: el cobro incompleto y necesito una solución.,1,generado_por_plantilla,train
+ex-0152,¿Podrían decirme por qué la devolución no funciona?,1,generado_por_plantilla,train
+ex-0210,Recibí mi pedido de forma incorrecta y voy a reportarlo.,1,generado_por_plantilla,train
+ex-0998,la entrega dañado y no tengo respueta.,0,generado_por_plantilla,train
+ex-0000,Seguimos sin la devolución y quisiera una respuesta.,1,generado_por_plantilla,train
+ex-0126,¿Es normal que el envío esté rayado?,1,generado_por_plantilla,train
+ex-0667,El servicio tardio y voy a reportarlo.,1,generado_por_plantilla,train
+ex-1170,"Me parece mala que mi solicitud, es inaceptable.",1,generado_por_plantilla,train
+ex-0163,¿No deberían resolver el cobroo sin costo?,1,generado_por_plantilla,train
+ex-0158,Consulta urgente: la devolución tardío y necesito una solución.,1,generado_por_plantilla,train
+ex-0067,¿Hay que activar la garantía aunque mi pedido esté con fallas?,0,generado_por_plantilla,train
+ex-0833,¿qué hago si mi pedido no conecta?,0,generado_por_plantilla,train
+ex-1206,la bicicleta dañado desde desde el primer día.,0,generado_por_plantilla,train
+ex-0142,el pedido tiene un defecto y voy a reportarlo.,1,generado_por_plantilla,train
+ex-0966,Sobre mi solicitud: mojado y sin novedades.,1,generado_por_plantilla,train
+ex-0458,Necesito información sobre compatibilidad.,0,generado_por_plantilla,train
+ex-0290,Quisiera saber politica de devolución sobre el cobro.,0,generado_por_plantilla,train
+ex-0105,el paquete abierto desde ayer.,0,generado_por_plantilla,train
+ex-0110,"Tengo un problema con la devolución, ¿cómo obtener el manual?",0,generado_por_plantilla,train
+ex-1066,"en caso de la factura dañado, ¿cuál es el detalle de horario?",0,generado_por_plantilla,train
+ex-1142,consulta: ¿se puede seguir mi envío con efectivo?,0,generado_por_plantilla,train
+ex-1003,la factura incompleto y no tengo respueta.,0,generado_por_plantilla,train
+ex-0949,"Buen día, ¿podrían indicarme la información sobre horario?",0,generado_por_plantilla,train
+ex-0327,¿Cuál es el detalle de disponibilidad de el monitor?,0,generado_por_plantilla,train
+ex-1217,la cámara no conecta desde ayer.,1,generado_por_plantilla,train
+ex-0095,"En caso de la entrega incompleto, ¿cuál es el detalle de compatibilidad?",0,generado_por_plantilla,train
+ex-0877,llevo dos días esperando mi solicitud y nadie se comunica.,1,generado_por_plantilla,train
+ex-1089,"Me parece decepcionante que el soporte, necesito un reembolso.",1,generado_por_plantilla,train
+ex-0871,¿Puedo seguir mi envío en la tienda?,0,generado_por_plantilla,train
+ex-0511,me comentan que mi cuenta dañado.,0,generado_por_plantilla,train
+ex-1184,la cámara tiene un error y requiero respuesta.,1,generado_por_plantilla,train
+ex-0054,quisiera saber manual sobre la garantía.,0,generado_por_plantilla,train
+ex-1192,mi cuenta incompleto y no tengo respuesta.,0,generado_por_plantilla,train
+ex-1117,Hay un monto incorrecto en mi factura y es inaceptable.,1,generado_por_plantilla,train
+ex-0883,"el cobro dañado, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0183,Sobre la garantía: abierto y sin novedades..,1,generado_por_plantilla,train
+ex-0631,Llevo desde el lunes esperando el soporte y nadie contesta.,1,generado_por_plantilla,train
+ex-0288,¿Cuánto cuesta suscripción?,0,generado_por_plantilla,train
+ex-0186,¿Hay que cambiar mi dirección aunque mi solicitud esté incompleto?,0,generado_por_plantilla,train
+ex-0390,"la entrega con fallas, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0165,La garantía no funciona y pido una aclaración.,1,generado_por_plantilla,train
+ex-0417,Me comentan que mi solicitud mojado.,0,generado_por_plantilla,train
+ex-0697,Me comentan que la garantía con fallas.,1,generado_por_plantilla,train
+ex-0117,"Me preocupa el envío, ¿cuál es el detalle de cobertura?",0,generado_por_plantilla,train
+ex-0076,¿No deberían resolver la factura sin costo?,1,generado_por_plantilla,train
+ex-0136,Me comentan que el cobro rayado.,1,generado_por_plantilla,train
+ex-0079,¿podrían decirme por qué mi cuenta no enciende?,1,generado_por_plantilla,train
+ex-0121,Me comentan que la devolución abierto.,1,generado_por_plantilla,train
+ex-0859,Quiero conocer plazo de entrega para seguir mi envío.,0,generado_por_plantilla,train
+ex-0357,"mi cuenta mojado, ¿qué sigue?",0,generado_por_plantilla,train
+ex-0180,la factura abierto y no tengo respueta.,0,generado_por_plantilla,train
+ex-1070,¿Podrían decirme por qué la garantía no enciende?,1,generado_por_plantilla,train
+ex-0257,Quisiera saber garantía sobre la entrega.,0,generado_por_plantilla,train
+ex-0887,el cobro mojado y no tengo respuesta.,0,generado_por_plantilla,train
+ex-1073,¿Dónde puedo contactar soporte mi solicitud?,0,generado_por_plantilla,train
+ex-1161,¿Podrían decirme por qué mi solicitud no conecta?,1,generado_por_plantilla,train
+ex-0744,¿A qué hora puedo cancelar un pedido en la app?,0,generado_por_plantilla,train
+ex-0416,No entiendo garantía: ¿me explican?,0,generado_por_plantilla,train
+ex-0494,el monitor rayado desde hace una semana.,1,generado_por_plantilla,train
+ex-0802,Me comentan que mi pedido rayado.,0,generado_por_plantilla,train
+ex-0534,"Me preocupa mi pedido, ¿cuál es el detalle de precio?",0,generado_por_plantilla,train
+ex-0454,es lenta que nadie resuelve nada sobre mi pedido..,1,generado_por_plantilla,train
+ex-0923,mi solicitud rayado y no tengo respuesta.,1,generado_por_plantilla,train
+ex-0908,la suscripción mojado desde después de la actualización.,1,generado_por_plantilla,train
+ex-0825,¿cuánto tiempo más tengo que esperar mi cuenta?,1,generado_por_plantilla,train
+ex-0151,La atención fue incoherente y quiero una solución.,1,generado_por_plantilla,train
+ex-0671,Sobre mi cuenta: abierto y sin novedades.,1,generado_por_plantilla,train
+ex-0130,el paquete abierto desde después de la actualización.,1,generado_por_plantilla,train
+ex-0452,Me gustaría entender por qué la factura dañado.,1,generado_por_plantilla,train
+ex-0722,"Tengo un problema con la garantía, ¿cómo obtener el manual?",0,generado_por_plantilla,train
+ex-0822,¿Es normal que mi cuenta esté rayado?,1,generado_por_plantilla,train
+ex-0407,"Si la garantía está abierto, ¿cómo activar la garantía?",0,generado_por_plantilla,train
+ex-1230,¿podrían decirme por qué el soporte no funciona?,1,generado_por_plantilla,train
+ex-0240,"Siento confusión con la entrega, ¿cuál es el compatibilidad?",0,generado_por_plantilla,train
+ex-0057,"No quiero quejarme, aunque la devolución mojado desde ayer.",1,generado_por_plantilla,train
+ex-0508,"Me molesta no saber plazo de entrega, ¿podrían decirme?",0,generado_por_plantilla,train
+ex-0605,Consulta: ¿se puede seguir mi envío con tarjeta?,0,generado_por_plantilla,train
+ex-0719,Sobre el envío: tardío y sin novedades.,1,generado_por_plantilla,train
+ex-1213,la suscripcion llego mojado y requiero respuesta.,1,generado_por_plantilla,train
+ex-0597,El servicio abierto y esperaba otra cosa.,1,generado_por_plantilla,train
+ex-0834,Llevo desde ayer esperando la garantía y nadie responde.,1,generado_por_plantilla,train
+ex-0099,¿Es normal que el soporte esté tardío?,1,generado_por_plantilla,train
+ex-0433,"la garantía tardío, ¿qué sigue?",1,generado_por_plantilla,train
+ex-0738,¿No deberían resolver mi pedido sin costo?,1,generado_por_plantilla,train
+ex-0380,el microondas rayado desde hace una semana.,0,generado_por_plantilla,train
+ex-0978,el microondas incompleto desde desde el primer día.,1,generado_por_plantilla,train
+ex-0423,"me molesta no saber disponibilidad, ¿podrían decirme?",0,generado_por_plantilla,train
+ex-0663,Tengo una duda sobre tiempo de respuesta de taladro.,0,generado_por_plantilla,train
+ex-0657,Me comentan que el envío tardio.,1,generado_por_plantilla,val
+ex-0015,el microondas no funciona desde después de la actualización.,1,generado_por_plantilla,val
+ex-0925,Quiero conocer cobertura para contactar soporte.,0,generado_por_plantilla,val
+ex-1048,Solo pregunto: ¿por qué la entrega sigue con fallas?,1,generado_por_plantilla,val
+ex-0292,"me parece lenta que mi solicitud, quiero una solución.",1,generado_por_plantilla,val
+ex-0435,qué política de devolución tiene silla?,0,generado_por_plantilla,val
+ex-0140,¿Qué hago si el envío no enciende?,0,generado_por_plantilla,val
+ex-0785,la devolución rayado y no tengo respuesta.,1,generado_por_plantilla,val
+ex-0660,¿No deberían resolver el envío sin costo?,1,generado_por_plantilla,val
+ex-0993,mi pedido incompleto y no tengo respueta.,0,generado_por_plantilla,val
+ex-1294,Recibí mi cuenta de forma incorrecta y pido una aclaración.,1,generado_por_plantilla,val
+ex-0916,la cámara tardío desde hace una semana.,1,generado_por_plantilla,val
+ex-0491,la cafetera incompleto desde hace una semana..,1,generado_por_plantilla,val
+ex-0650,"el monitor se rompió y tiene un golpe, necesito un reembolso.",1,generado_por_plantilla,val
+ex-0096,"Tengo un problema con el envío, ¿cómo cambiar mi dirección?",0,generado_por_plantilla,val
+ex-0114,¿Hay que activar la garantía aunque el envío esté dañado?,0,generado_por_plantilla,val
+ex-0428,el paquete llegó rayado y es inaceptable.,1,generado_por_plantilla,val
+ex-1167,¿A qué hora puedo activar la garantía en el catálogo?,0,generado_por_plantilla,val
+ex-0278,la entrega con fallas y no tengo respuesta.,0,generado_por_plantilla,val
+ex-0488,Solo pregunto: ¿por qué la garantía sigue con fallas?,1,generado_por_plantilla,val
+ex-0906,Me comentan que la devolución mojado.,1,generado_por_plantilla,val
+ex-0950,¿Hay que cancelar un pedido aunque mi pedido esté tardío?,0,generado_por_plantilla,val
+ex-1056,Qué compatibilidad tiene impresora?,0,generado_por_plantilla,val
+ex-0354,"Me parece confusa que mi pedido, voy a reportarlo.",1,generado_por_plantilla,val
+ex-0148,"la factura incompleto, ¿qué sigue?",1,generado_por_plantilla,val
+ex-0299,Quiero conocer cobertura para hacer un pedido.,0,generado_por_plantilla,val
+ex-1132,La atención fue incoherente y es inaceptable.,1,generado_por_plantilla,val
+ex-0937,¿Cómo puedo obtener el manual mi el envío?,0,generado_por_plantilla,val
+ex-0353,¿Qué hago si la garantía no conecta?,0,generado_por_plantilla,val
+ex-0052,la laptop tardío desde después de la actualización.,1,generado_por_plantilla,val
+ex-1268,Nadie responde mi el envío después de más de una semana.,1,generado_por_plantilla,val
+ex-1072,"Si el envío está abierto, ¿cómo pagar?",0,generado_por_plantilla,val
+ex-0755,Me comentan que el envío dañado.,0,generado_por_plantilla,val
+ex-0647,Quisiera saber tiempo de respuesta sobre el soporte.,0,generado_por_plantilla,val
+ex-0678,Solo pregunto: ¿por qué el cobro sigue abierto?,1,generado_por_plantilla,val
+ex-0274,Me comentan que la garantía tardio.,1,generado_por_plantilla,val
+ex-0924,Recibí la garantía de forma incorrecta y quiero una solución.,1,generado_por_plantilla,val
+ex-0944,¿Es normal que mi solicitud esté incompleto?,1,generado_por_plantilla,val
+ex-0792,Quisiera saber costo de envío sobre mi pedido.,0,generado_por_plantilla,val
+ex-0516,"el monitor se rompió y tiene un defecto, pido una aclaración.",1,generado_por_plantilla,val
+ex-0042,Seguimos sin la factura y quisiera una respuesta.,1,generado_por_plantilla,val
+ex-0499,¿A qué hora puedo pagar en sucursales?,0,generado_por_plantilla,val
+ex-0085,Me cobraron una comisión no anunciada y quiero una solución.,1,generado_por_plantilla,val
+ex-0929,Quiero saber si la entrega incluye política de devolución.,0,generado_por_plantilla,val
+ex-0058,Me comentan que el cobro dañado.,1,generado_por_plantilla,val
+ex-0381,el soporte mojado y no tengo respuesta.,0,generado_por_plantilla,val
+ex-1031,Nadie resuelve nada mi mi cuenta después de desde el lunes.,1,generado_por_plantilla,val
+ex-0820,la entrega tardio y no tengo respuesta.,1,generado_por_plantilla,val
+ex-0332,¿No deberían resolver mi cuenta sin costo?,1,generado_por_plantilla,val
+ex-0248,"la entrega tardío, ¿qué sigue?",1,generado_por_plantilla,val
+ex-1127,¿Qué hago si mi solicitud no enciende?,0,generado_por_plantilla,val
+ex-0893,¿hay que pagar aunque la entrega esté mojado?,0,generado_por_plantilla,val
+ex-0178,¿Podrían decirme por qué el cobro no funciona?,1,generado_por_plantilla,val
+ex-1238,¿Podrían decirme por qué mi pedido no carga?,1,generado_por_plantilla,val
+ex-0131,Sobre el soporte: con fallas y sin novedades.,0,generado_por_plantilla,val
+ex-0421,Me comentan que el envío incompleto.,1,generado_por_plantilla,val
+ex-0552,"No es una queja, pero el pedido llegó abierto y nadie responde.",1,generado_por_plantilla,val
+ex-0621,¿Hay que solicitar una devolución aunque mi pedido esté dañado?,0,generado_por_plantilla,val
+ex-0674,"mi pedido mojado, ¿qué sigue?",0,generado_por_plantilla,val
+ex-0743,la bicicleta incompleto desde hace una semana.,1,generado_por_plantilla,val
+ex-1211,¿Es normal que mi pedido esté abierto?,1,generado_por_plantilla,val
+ex-1149,quiero saber si la entrega incluye horario.,0,generado_por_plantilla,val
+ex-0284,el router llegó rayado y voy a reportarlo.,1,generado_por_plantilla,val
+ex-1271,No entiendo costo de envío: ¿me explican?,0,generado_por_plantilla,val
+ex-1119,Sobre el cobro: abierto y sin novedades.,1,generado_por_plantilla,val
+ex-0493,Me gustaría conocer horario antes de solicitar una devolución.,0,generado_por_plantilla,val
+ex-0689,sobre el cobro: rayado y sin novedades.,1,generado_por_plantilla,val
+ex-0941,"en caso de el envío abierto, ¿cuál es el detalle de plazo de entrega?",0,generado_por_plantilla,val
+ex-0502,"la devolución mojado, ¿qué sigue?",0,generado_por_plantilla,val
+ex-0083,Qué manual tiene silla?,0,generado_por_plantilla,val
+ex-0632,me comentan que la garantía dañado.,1,generado_por_plantilla,val
+ex-0413,La atención fue lenta y pido una aclaración.,1,generado_por_plantilla,val
+ex-1134,¿Hay que cancelar un pedido aunque la devolución esté rayado?,0,generado_por_plantilla,val
+ex-1159,No entiendo cobertura: ¿me explican?,0,generado_por_plantilla,val
+ex-0029,Quiero saber el costo si hay un cargo duplicado.,0,generado_por_plantilla,val
+ex-1020,Sobre mi pedido: abierto y sin novedades.,1,generado_por_plantilla,val
+ex-0918,Me comentan que el soporte mojado.,1,generado_por_plantilla,val
+ex-0475,Seguimos sin la entrega y quisiera una respuesta..,1,generado_por_plantilla,val
+ex-1156,seguimos sin mi pedido y quisiera una respuesta.,1,generado_por_plantilla,val
+ex-1194,me gustaría conocer características antes de obtener el manual.,0,generado_por_plantilla,val
+ex-0086,Quiero saber si la garantía incluye tiempo de respuesta.,0,generado_por_plantilla,val
+ex-0617,"Me parece lenta que la devolución, es inaceptable.",1,generado_por_plantilla,val
+ex-0644,Quisiera saber garantía sobre la factura.,0,generado_por_plantilla,val
+ex-1164,"el teléfono se rompió y tiene piezas sueltas, quiero una solución.",1,generado_por_plantilla,val
+ex-0766,"Buen día, ¿podrían indicarme la información sobre costo de envío?",0,generado_por_plantilla,val
+ex-0341,Sobre el cobro: con fallas y sin novedades.,0,generado_por_plantilla,val
+ex-0521,Me comentan que el cobro con fallas..,0,generado_por_plantilla,val
+ex-0387,No entiendo plazo de entrega: ¿me explican?,0,generado_por_plantilla,val
+ex-0252,Sobre la entrega: dañado y sin novedades.,0,generado_por_plantilla,val
+ex-0175,¿Cuánto cuesta silla?,0,generado_por_plantilla,val
+ex-0012,Consulta urgente: la entrega tardio y necesito una solución.,1,generado_por_plantilla,val
+ex-0981,Quiero saber el costo si hay una comisión no anunciada.,0,generado_por_plantilla,val
+ex-0731,Me gustaría entender por qué la entrega dañado.,1,generado_por_plantilla,val
+ex-0676,la suscripción con fallas desde hace una semana.,0,generado_por_plantilla,val
+ex-0484,¿cuál es el detalle de cobertura de la impresora?,0,generado_por_plantilla,val
+ex-0068,"Siento confusión con el envío, ¿cuál es el manual?",0,generado_por_plantilla,val
+ex-0084,Me comentan que mi cuenta incompleto.,0,generado_por_plantilla,val
+ex-1264,"Siento confusión con mi pedido, ¿cuál es el características?",0,generado_por_plantilla,val
+ex-0772,Sobre mi solicitud: incompleto y sin novedades.,1,generado_por_plantilla,val
+ex-1103,El servicio dañado y esperaba otra cosa.,1,generado_por_plantilla,val
+ex-0821,consulta urgente: el soporte dañado y nesesito una solución.,1,generado_por_plantilla,val
+ex-0446,la garantía tardio y no tengo respuesta.,0,generado_por_plantilla,val
+ex-0639,Sobre el envío: incompleto y sin novedades.,1,generado_por_plantilla,val
+ex-0128,"Tengo un problema con la devolución, ¿cómo pagar?",0,generado_por_plantilla,val
+ex-0170,"Si la entrega está rayado, ¿cómo hacer un pedido?",0,generado_por_plantilla,val
+ex-1028,Es insuficiente que nadie contesta sobre la devolución.,1,generado_por_plantilla,val
+ex-0386,"la suscripcion se rompió y tiene un defecto, quiero una solución.",1,generado_por_plantilla,val
+ex-0309,¿Cuánto tiempo más tengo que esperar la garantía?,1,generado_por_plantilla,val
+ex-0500,el taladro incompleto desde después de la actualización.,0,generado_por_plantilla,val
+ex-1195,La atención fue insuficiente y requiero respuesta.,1,generado_por_plantilla,val
+ex-1252,Me comentan que la devolución incompleto.,1,generado_por_plantilla,val
+ex-0478,"Me preocupa la garantía, ¿cuál es el detalle de plazo de entrega?",0,generado_por_plantilla,val
+ex-0037,Necesito información sobre garantía.,0,generado_por_plantilla,val
+ex-0696,Llevo desde ayer esperando mi solicitud y nadie responde.,1,generado_por_plantilla,val
+ex-0999,"si el envío está tardío, ¿cómo solicitar una devolución?",0,generado_por_plantilla,val
+ex-1299,"En caso de la devolución incompleto, ¿cuál es el detalle de garantía?",0,generado_por_plantilla,val
+ex-0119,Sobre el soporte: abierto y sin novedades.,0,generado_por_plantilla,val
+ex-0349,Sobre el cobro: rayado y sin novedades.,1,generado_por_plantilla,val
+ex-0662,necesito informacion sobre disponibilidad.,0,generado_por_plantilla,val
+ex-1109,mi pedido incompleto y no tengo respuesta.,0,generado_por_plantilla,val
+ex-0230,la suscripción dañado desde hace una semana.,0,generado_por_plantilla,val
+ex-0885,"No quiero quejarme, aunque la entrega abierto desde hace una semana.",1,generado_por_plantilla,val
+ex-0741,Consulta urgente: el cobro tardío y necesito una solución.,1,generado_por_plantilla,val
+ex-0988,"la devolución dañado, ¿qué sigue?",0,generado_por_plantilla,val
+ex-0866,el taladro incompleto desde hace una semana.,0,generado_por_plantilla,val
+ex-0607,¿no deberían resolver la devolución sin costo?,1,generado_por_plantilla,val
+ex-0749,"Tengo un problema con el cobro, ¿cómo seguir mi envío?",0,generado_por_plantilla,val
+ex-0173,el router tiene un defecto y necesito un reembolso.,1,generado_por_plantilla,val
+ex-0681,¿Hay que obtener el manual aunque la entrega esté dañado?,0,generado_por_plantilla,val
+ex-0976,¿Dónde puedo cambiar mi dirección la entrega?,0,generado_por_plantilla,val
+ex-1112,La garantía no enciende y es inaceptable.,1,generado_por_plantilla,val
+ex-0571,Sobre el envío: dañado y sin novedades.,0,generado_por_plantilla,val
+ex-1129,Me gustaría entender por qué la entrega con fallas..,1,generado_por_plantilla,val
+ex-1275,la laptop llegoo rayado y esperaba otra cosa.,1,generado_por_plantilla,val
+ex-1059,"En caso de la entrega incompleto, ¿cuál es el detalle de plazo de entrega?",0,generado_por_plantilla,val
+ex-1283,"No es una queja, pero el taladro llegó dañado y nadie da una explicación.",1,generado_por_plantilla,val
+ex-0786,¿cuánto tiempo más tengo que esperar mi solicitud?,1,generado_por_plantilla,val
+ex-0141,la impresora mojado desde desde el primer día.,1,generado_por_plantilla,val
+ex-1080,Nadie resuelve nada mi mi pedido después de dos días.,1,generado_por_plantilla,val
+ex-0777,"la garantía abierto, ¿qué sigue?",1,generado_por_plantilla,val
+ex-0379,"Si mi cuenta está con fallas, ¿cómo seguir mi envío?",0,generado_por_plantilla,val
+ex-0583,Consulta: ¿se puede contactar soporte con transferencia?,0,generado_por_plantilla,val
+ex-0253,Qué compatibilidad tiene silla?,0,generado_por_plantilla,val
+ex-0112,"la entrega incompleto, ¿qué sigue?",0,generado_por_plantilla,val
+ex-0442,es incoherente que nadie se comunica sobre la factura.,1,generado_por_plantilla,val
+ex-0725,"mi cuenta abierto, ¿qué sigue?",0,generado_por_plantilla,val
+ex-1051,El servicio mojado y es inaceptable.,1,generado_por_plantilla,val
+ex-1023,"No es una queja, pero el impresora llegó rayado y nadie responde..",1,generado_por_plantilla,val
+ex-0695,la cámara no funciona desde hace una semana.,1,generado_por_plantilla,val
+ex-0735,Consulta urgente: el envío tardío y necesito una solución..,1,generado_por_plantilla,val
+ex-0946,"Si mi solicitud está mojado, ¿cómo cambiar mi dirección?",0,generado_por_plantilla,val
+ex-0830,"el envío rayado, ¿qué sigue?",0,generado_por_plantilla,val
+ex-0869,el router no conecta desde después de la actualización.,1,generado_por_plantilla,val
+ex-0979,"Si el soporte está con fallas, ¿cómo obtener el manual?",0,generado_por_plantilla,val
+ex-0795,Es mala que nadie resuelve nada sobre la entrega.,1,generado_por_plantilla,val
+ex-1040,la impresora abierto desde después de la actualización.,0,generado_por_plantilla,val
+ex-0273,Solo pregunto: ¿por qué mi cuenta sigue mojado?,1,generado_por_plantilla,val
+ex-0287,Seguimos sin el cobro y quisiera una respuesta.,1,generado_por_plantilla,val
+ex-0837,la impresora rayado desde después de la actualización.,0,generado_por_plantilla,val
+ex-0023,el router incompleto desde después de la actualización.,0,generado_por_plantilla,val
+ex-0635,"no es una queja, pero el tablet llegó dañado y nadie se comunica.",1,generado_por_plantilla,val
+ex-0808,Quisiera saber precio sobre la entrega.,0,generado_por_plantilla,val
+ex-0466,¿Qué hago si la entrega no enciende?,0,generado_por_plantilla,val
+ex-0590,¿puedo cancelar un pedido en la app?,0,generado_por_plantilla,val
+ex-0225,"mi cuenta incompleto, ¿qué sigue?",1,generado_por_plantilla,val
+ex-1162,¿Dónde puedo obtener el manual mi solicitud?,0,generado_por_plantilla,val
+ex-0505,¿Hay que pagar aunque el cobro esté incompleto?,0,generado_por_plantilla,val
+ex-0604,Qué horario tiene paquete?,0,generado_por_plantilla,val
+ex-0980,consulta urgente: la devolución dañado y necesito una solución.,1,generado_por_plantilla,val
+ex-0135,"la garantía rayado, ¿qué sigue?",0,generado_por_plantilla,val
+ex-0226,el soporte tardío y no tengo respuesta.,1,generado_por_plantilla,val
+ex-0337,"No es una queja, pero el cámara llegó rayado y nadie contesta.",1,generado_por_plantilla,val
+ex-0448,¿Cómo puedo contactar soporte mi el cobro?,0,generado_por_plantilla,val
+ex-0221,Me comentan que la factura rayado.,0,generado_por_plantilla,val
+ex-0622,el microondas con fallas desde ayer.,0,generado_por_plantilla,val
+ex-0453,¿Podrían decirme por qué mi pedido no funciona?,1,generado_por_plantilla,val
+ex-0283,la factura rayado y no tengo respueta.,0,generado_por_plantilla,val
+ex-0911,El servicio mojado y requiero respuesta.,1,generado_por_plantilla,val
+ex-0222,"Buen día, ¿podrían indicarme la información sobre cobertura?",0,generado_por_plantilla,val
+ex-0030,el taladro dañado desde después de la actualización.,1,generado_por_plantilla,val
+ex-0576,Sobre la factura: con fallas y sin novedades.,1,generado_por_plantilla,val
+ex-0753,Solo pregunto: ¿por qué mi solicitud sigue abierto?,1,generado_por_plantilla,val
+ex-0434,"No es una queja, pero el tablet llego con fallas y nadie se comunica.",1,generado_por_plantilla,val
+ex-0399,¿No deberían resolver el soporte sin costo?,1,generado_por_plantilla,val
+ex-0685,Quiero saber si el soporte incluye precio..,0,generado_por_plantilla,val
+ex-0398,mi solicitud abierto y no tengo respuesta.,0,generado_por_plantilla,val
+ex-1254,¿cuánto cuesta bicicleta?,0,generado_por_plantilla,val
+ex-1125,Llevo varias horas esperando la garantía y nadie contesta.,1,generado_por_plantilla,val
+ex-0897,la silla tardío desde hace una semana.,1,generado_por_plantilla,val
+ex-0061,"Me preocupa mi cuenta, ¿cuál es el detalle de garantía?",0,generado_por_plantilla,val
+ex-0164,"la devolución incompleto, ¿qué sigue?",1,generado_por_plantilla,val
+ex-0841,Solicité la cancelación de el cobro y todavía pido una aclaración.,1,generado_por_plantilla,val
+ex-0579,¿Cuánto tiempo más tengo que esperar el cobroo?,1,generado_por_plantilla,val
+ex-0247,"No quiero quejarme, aunque la devolución con fallas desde desde el primer día..",1,generado_por_plantilla,val
+ex-0441,la devolución dañado y no tengo respuesta.,0,generado_por_plantilla,val
+ex-0302,"No es una queja, pero el microondas llegoo mojado y nadie da una explicación.",1,generado_por_plantilla,val
+ex-0554,mi pedido tardio y no tengo respuesta.,1,generado_por_plantilla,val
+ex-0200,¿Hay que seguir mi envío aunque mi solicitud esté abierto?,0,generado_por_plantilla,val
+ex-1035,el pedido tiene un golpe y necesito un reembolso.,1,generado_por_plantilla,val
+ex-0706,¿Qué hago si el cobro no funciona?,0,generado_por_plantilla,val
+ex-0301,Me comentan que la factura con fallas.,0,generado_por_plantilla,val
+ex-0188,la garantía no carga y pido una aclaración.,1,generado_por_plantilla,val
+ex-1012,"siento confusión con el soporte, ¿cuál es el tiempo de respuesta?",0,generado_por_plantilla,val
+ex-0634,Sobre mi solicitud: con fallas y sin novedades.,1,generado_por_plantilla,val
+ex-0600,"Tengo un problema con mi pedido, ¿cómo obtener el manual?",0,generado_por_plantilla,val
+ex-0279,¿Puedo cancelar un pedido en el catálogo?,0,generado_por_plantilla,val
+ex-0620,"Si mi solicitud está abierto, ¿cómo contactar soporte?",0,generado_por_plantilla,val
+ex-0243,"No es una queja, pero el taladro llegó con fallas y nadie resuelve nada.",1,generado_por_plantilla,val
+ex-0556,"Siento confusión con la devolución, ¿cuál es el precio?",0,generado_por_plantilla,val
+ex-0498,"el cobro abierto, ¿qué sigue?",1,generado_por_plantilla,val
+ex-0886,¿Hay que hacer un pedido aunque mi cuenta esté incompleto?,0,generado_por_plantilla,val
+ex-1190,"Tengo un problema con la factura, ¿cómo solicitar una devolución?",0,generado_por_plantilla,val
+ex-0474,la silla llegó abierto y requiero respuesta.,1,generado_por_plantilla,val
+ex-0344,Sobre mi solicitud: tardío y sin novedades.,0,generado_por_plantilla,val
+ex-0366,"No quiero quejarme, aunque el envío incompleto desde desde el primer día.",1,generado_por_plantilla,val
+ex-0476,el pedido abierto desde hace una semana.,0,generado_por_plantilla,val
+ex-0368,Solo pregunto: ¿por qué el cobro sigue mojado?,1,generado_por_plantilla,val
+ex-0189,"Me preocupa la garantía, ¿cuál es el detalle de politica de devolución?",0,generado_por_plantilla,val
+ex-0844,¿Hay que solicitar una devolución aunque el cobro esté abierto?,0,generado_por_plantilla,val
+ex-1007,el cobro rayado y no tengo respuesta.,1,generado_por_plantilla,val
+ex-0260,¿Cuál es el detalle de características de la tablet?,0,generado_por_plantilla,val
+ex-1233,¿qué hago si el cobro no conecta?,0,generado_por_plantilla,val
+ex-0628,¿Qué hago si el cobro no carga?,0,generado_por_plantilla,val
+ex-1196,¿Hay que contactar soporte aunque la entrega esté abierto?,0,generado_por_plantilla,val
+ex-0779,el cobro con fallas y no tengo respuesta.,0,generado_por_plantilla,val
+ex-1047,¿Dónde puedo pagar el cobro?,0,generado_por_plantilla,val
+ex-0234,"Si mi solicitud está tardío, ¿cómo solicitar una devolución?",0,generado_por_plantilla,val
+ex-0214,Sobre mi pedido: incompleto y sin novedades.,1,generado_por_plantilla,val
+ex-0603,¿Es normal que la garantía esté con fallas?,1,generado_por_plantilla,val
+ex-0008,Me comentan que el soporte con fallas.,0,generado_por_plantilla,val
+ex-0996,la factura incompleto y no tengo respuesta.,1,generado_por_plantilla,val
+ex-0780,la bicicleta mojado desde después de la actualización.,1,generado_por_plantilla,val
+ex-1225,¿Hay que obtener el manual aunque mi cuenta esté con fallas?,0,generado_por_plantilla,val
+ex-0228,¿Cómo puedo seguir mi envío mi la devolución?,0,generado_por_plantilla,val
+ex-0462,la garantía dañado y no tengo respuesta.,1,generado_por_plantilla,val
+ex-0774,Solo pregunto: ¿por qué mi solicitud sigue rayado?,1,generado_por_plantilla,val
+ex-0359,"si la devolución está tardío, ¿cómo hacer un pedido?",0,generado_por_plantilla,val
+ex-0485,La atención fue confusa y no acepto esto..,1,generado_por_plantilla,val
+ex-1111,la bicicleta tiene rayas y requiero respuesta.,1,generado_por_plantilla,val
+ex-0254,Quiero conocer manual para obtener el manual..,0,generado_por_plantilla,val

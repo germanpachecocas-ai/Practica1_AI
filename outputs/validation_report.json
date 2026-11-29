@@ -1,0 +1,2123 @@
+{
+  "semilla": 42,
+  "costos": {
+    "falso_positivo": 1,
+    "falso_negativo": 5
+  },
+  "tamano": {
+    "train": 650,
+    "validacion": 240
+  },
+  "caracteristicas_tfidf": 785,
+  "baselines": {
+    "clase_mayoritaria": {
+      "clase": 0,
+      "exactitud": 0.5083333333333333,
+      "tn": 122,
+      "fp": 0,
+      "fn": 118,
+      "tp": 0,
+      "costo_esperado_por_1000": 2458.3333333333335,
+      "costo_total": 590
+    },
+    "regla_palabras_clave": {
+      "exactitud": 0.5708333333333333,
+      "tn": 80,
+      "fp": 42,
+      "fn": 61,
+      "tp": 57,
+      "costo_esperado_por_1000": 1445.8333333333333,
+      "costo_total": 347
+    }
+  },
+  "modelo": {
+    "arquitectura": "TF-IDF (1-2 gramas) -> densa 32 ReLU -> densa 1 sigmoide, Adam, early stopping en validación",
+    "epochs_ejecutadas": 17,
+    "mejor_val_loss": 0.2661095502695489,
+    "historial": [
+      {
+        "epoch": 1,
+        "train_loss": 1.1217941001910545,
+        "val_loss": 0.3314367917230471
+      },
+      {
+        "epoch": 2,
+        "train_loss": 1.9385281119116213,
+        "val_loss": 0.2661095502695489
+      },
+      {
+        "epoch": 3,
+        "train_loss": 2.245582748079739,
+        "val_loss": 0.2905934393443564
+      },
+      {
+        "epoch": 4,
+        "train_loss": 2.360876308178174,
+        "val_loss": 0.32103985670679014
+      },
+      {
+        "epoch": 5,
+        "train_loss": 2.379583863176783,
+        "val_loss": 0.32893153458792385
+      },
+      {
+        "epoch": 6,
+        "train_loss": 2.437391159154691,
+        "val_loss": 0.37483204483743443
+      },
+      {
+        "epoch": 7,
+        "train_loss": 2.527886219155386,
+        "val_loss": 0.3502114325320556
+      },
+      {
+        "epoch": 8,
+        "train_loss": 2.533286983794163,
+        "val_loss": 0.38739089019027245
+      },
+      {
+        "epoch": 9,
+        "train_loss": 2.5643854769461845,
+        "val_loss": 0.3775689952199765
+      },
+      {
+        "epoch": 10,
+        "train_loss": 2.588451261239681,
+        "val_loss": 0.3913882825280505
+      },
+      {
+        "epoch": 11,
+        "train_loss": 2.607783196889303,
+        "val_loss": 0.4331931303153206
+      },
+      {
+        "epoch": 12,
+        "train_loss": 2.6790557671957456,
+        "val_loss": 0.4110158638416669
+      },
+      {
+        "epoch": 13,
+        "train_loss": 2.6750589480920195,
+        "val_loss": 0.442271953804382
+      },
+      {
+        "epoch": 14,
+        "train_loss": 2.768565276286662,
+        "val_loss": 0.45609707773531705
+      },
+      {
+        "epoch": 15,
+        "train_loss": 2.8084150158803216,
+        "val_loss": 0.42854706728388414
+      },
+      {
+        "epoch": 16,
+        "train_loss": 2.7546791535072868,
+        "val_loss": 0.47605559290277627
+      },
+      {
+        "epoch": 17,
+        "train_loss": 2.846637309465673,
+        "val_loss": 0.4378531893244151
+      }
+    ]
+  },
+  "calibracion": {
+    "metodo": "isotónica",
+    "alternativas": {
+      "isotónica": {
+        "ece": 7.041666665610901e-07,
+        "descartada": false
+      },
+      "platt": {
+        "ece": 0.04038341143725493,
+        "descartada": true
+      }
+    },
+    "criterio": "Se prefiere Platt salvo que isotónica mejore el ECE en más de 0.02; isotónica produce probabilidades 0/1 degeneradas que anulan el barrido de umbral.",
+    "ece_antes": 0.045074623689324855,
+    "ece_despues": 7.041666665610901e-07,
+    "ece_recalculado_antes": 0.045074623689324855,
+    "ece_recalculado_despues": 3.053113317719181e-17,
+    "fiabilidad_antes": [
+      {
+        "bin": 5,
+        "n": 34,
+        "confianza": 0.5453221627078397,
+        "exactitud": 0.47058823529411764,
+        "gap": -0.07473392741372209
+      },
+      {
+        "bin": 6,
+        "n": 23,
+        "confianza": 0.6582042293977743,
+        "exactitud": 0.43478260869565216,
+        "gap": -0.22342162070212218
+      },
+      {
+        "bin": 7,
+        "n": 14,
+        "confianza": 0.7599331283438974,
+        "exactitud": 0.7142857142857143,
+        "gap": -0.04564741405818307
+      },
+      {
+        "bin": 8,
+        "n": 9,
+        "confianza": 0.8444779736166699,
+        "exactitud": 0.7777777777777778,
+        "gap": -0.06670019583889208
+      },
+      {
+        "bin": 9,
+        "n": 160,
+        "confianza": 0.9818819167633874,
+        "exactitud": 0.99375,
+        "gap": 0.011868083236612592
+      }
+    ],
+    "fiabilidad_despues": [
+      {
+        "bin": 5,
+        "n": 66,
+        "confianza": 0.5757575757575759,
+        "exactitud": 0.5757575757575758,
+        "gap": -1.1102230246251565e-16
+      },
+      {
+        "bin": 8,
+        "n": 5,
+        "confianza": 0.8,
+        "exactitud": 0.8,
+        "gap": 0.0
+      },
+      {
+        "bin": 9,
+        "n": 169,
+        "confianza": 1.0,
+        "exactitud": 1.0,
+        "gap": 0.0
+      }
+    ]
+  },
+  "umbral": {
+    "elegido": 0.57,
+    "criterio": "mínimo costo esperado por 1000 casos en validación con probabilidades calibradas; en empate se elige el umbral más alto para reducir falsas alarmas",
+    "mejor_sin_calibrar": {
+      "umbral": 0.3,
+      "tn": 93,
+      "fp": 29,
+      "fn": 0,
+      "tp": 118,
+      "costo_esperado_por_1000": 120.83333333333333,
+      "costo_total": 29
+    },
+    "barrido_sin_calibrar": [
+      {
+        "umbral": 0.05,
+        "tn": 72,
+        "fp": 50,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 208.33333333333334,
+        "costo_total": 50
+      },
+      {
+        "umbral": 0.06,
+        "tn": 74,
+        "fp": 48,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 200.0,
+        "costo_total": 48
+      },
+      {
+        "umbral": 0.07,
+        "tn": 75,
+        "fp": 47,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 195.83333333333334,
+        "costo_total": 47
+      },
+      {
+        "umbral": 0.08,
+        "tn": 77,
+        "fp": 45,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 187.5,
+        "costo_total": 45
+      },
+      {
+        "umbral": 0.09,
+        "tn": 79,
+        "fp": 43,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 179.16666666666666,
+        "costo_total": 43
+      },
+      {
+        "umbral": 0.1,
+        "tn": 80,
+        "fp": 42,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 175.0,
+        "costo_total": 42
+      },
+      {
+        "umbral": 0.11,
+        "tn": 80,
+        "fp": 42,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 175.0,
+        "costo_total": 42
+      },
+      {
+        "umbral": 0.12,
+        "tn": 80,
+        "fp": 42,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 175.0,
+        "costo_total": 42
+      },
+      {
+        "umbral": 0.13,
+        "tn": 81,
+        "fp": 41,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 170.83333333333334,
+        "costo_total": 41
+      },
+      {
+        "umbral": 0.14,
+        "tn": 81,
+        "fp": 41,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 170.83333333333334,
+        "costo_total": 41
+      },
+      {
+        "umbral": 0.15,
+        "tn": 82,
+        "fp": 40,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 166.66666666666666,
+        "costo_total": 40
+      },
+      {
+        "umbral": 0.16,
+        "tn": 85,
+        "fp": 37,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 154.16666666666669,
+        "costo_total": 37
+      },
+      {
+        "umbral": 0.17,
+        "tn": 85,
+        "fp": 37,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 154.16666666666669,
+        "costo_total": 37
+      },
+      {
+        "umbral": 0.18,
+        "tn": 85,
+        "fp": 37,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 154.16666666666669,
+        "costo_total": 37
+      },
+      {
+        "umbral": 0.19,
+        "tn": 86,
+        "fp": 36,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 150.0,
+        "costo_total": 36
+      },
+      {
+        "umbral": 0.2,
+        "tn": 86,
+        "fp": 36,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 150.0,
+        "costo_total": 36
+      },
+      {
+        "umbral": 0.21,
+        "tn": 87,
+        "fp": 35,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 145.83333333333334,
+        "costo_total": 35
+      },
+      {
+        "umbral": 0.22,
+        "tn": 89,
+        "fp": 33,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 137.5,
+        "costo_total": 33
+      },
+      {
+        "umbral": 0.23,
+        "tn": 90,
+        "fp": 32,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 133.33333333333334,
+        "costo_total": 32
+      },
+      {
+        "umbral": 0.24,
+        "tn": 91,
+        "fp": 31,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 129.16666666666669,
+        "costo_total": 31
+      },
+      {
+        "umbral": 0.25,
+        "tn": 92,
+        "fp": 30,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 125.0,
+        "costo_total": 30
+      },
+      {
+        "umbral": 0.26,
+        "tn": 92,
+        "fp": 30,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 125.0,
+        "costo_total": 30
+      },
+      {
+        "umbral": 0.27,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.28,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.29,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.3,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.31,
+        "tn": 93,
+        "fp": 29,
+        "fn": 2,
+        "tp": 116,
+        "costo_esperado_por_1000": 162.5,
+        "costo_total": 39
+      },
+      {
+        "umbral": 0.32,
+        "tn": 94,
+        "fp": 28,
+        "fn": 4,
+        "tp": 114,
+        "costo_esperado_por_1000": 200.0,
+        "costo_total": 48
+      },
+      {
+        "umbral": 0.33,
+        "tn": 95,
+        "fp": 27,
+        "fn": 4,
+        "tp": 114,
+        "costo_esperado_por_1000": 195.83333333333334,
+        "costo_total": 47
+      },
+      {
+        "umbral": 0.34,
+        "tn": 95,
+        "fp": 27,
+        "fn": 6,
+        "tp": 112,
+        "costo_esperado_por_1000": 237.5,
+        "costo_total": 57
+      },
+      {
+        "umbral": 0.35,
+        "tn": 95,
+        "fp": 27,
+        "fn": 6,
+        "tp": 112,
+        "costo_esperado_por_1000": 237.5,
+        "costo_total": 57
+      },
+      {
+        "umbral": 0.36,
+        "tn": 95,
+        "fp": 27,
+        "fn": 7,
+        "tp": 111,
+        "costo_esperado_por_1000": 258.33333333333337,
+        "costo_total": 62
+      },
+      {
+        "umbral": 0.37,
+        "tn": 96,
+        "fp": 26,
+        "fn": 8,
+        "tp": 110,
+        "costo_esperado_por_1000": 275.0,
+        "costo_total": 66
+      },
+      {
+        "umbral": 0.38,
+        "tn": 97,
+        "fp": 25,
+        "fn": 8,
+        "tp": 110,
+        "costo_esperado_por_1000": 270.8333333333333,
+        "costo_total": 65
+      },
+      {
+        "umbral": 0.39,
+        "tn": 97,
+        "fp": 25,
+        "fn": 8,
+        "tp": 110,
+        "costo_esperado_por_1000": 270.8333333333333,
+        "costo_total": 65
+      },
+      {
+        "umbral": 0.4,
+        "tn": 97,
+        "fp": 25,
+        "fn": 8,
+        "tp": 110,
+        "costo_esperado_por_1000": 270.8333333333333,
+        "costo_total": 65
+      },
+      {
+        "umbral": 0.41,
+        "tn": 97,
+        "fp": 25,
+        "fn": 8,
+        "tp": 110,
+        "costo_esperado_por_1000": 270.8333333333333,
+        "costo_total": 65
+      },
+      {
+        "umbral": 0.42,
+        "tn": 97,
+        "fp": 25,
+        "fn": 8,
+        "tp": 110,
+        "costo_esperado_por_1000": 270.8333333333333,
+        "costo_total": 65
+      },
+      {
+        "umbral": 0.43,
+        "tn": 97,
+        "fp": 25,
+        "fn": 9,
+        "tp": 109,
+        "costo_esperado_por_1000": 291.6666666666667,
+        "costo_total": 70
+      },
+      {
+        "umbral": 0.44,
+        "tn": 97,
+        "fp": 25,
+        "fn": 11,
+        "tp": 107,
+        "costo_esperado_por_1000": 333.3333333333333,
+        "costo_total": 80
+      },
+      {
+        "umbral": 0.45,
+        "tn": 97,
+        "fp": 25,
+        "fn": 11,
+        "tp": 107,
+        "costo_esperado_por_1000": 333.3333333333333,
+        "costo_total": 80
+      },
+      {
+        "umbral": 0.46,
+        "tn": 98,
+        "fp": 24,
+        "fn": 13,
+        "tp": 105,
+        "costo_esperado_por_1000": 370.83333333333337,
+        "costo_total": 89
+      },
+      {
+        "umbral": 0.47,
+        "tn": 98,
+        "fp": 24,
+        "fn": 13,
+        "tp": 105,
+        "costo_esperado_por_1000": 370.83333333333337,
+        "costo_total": 89
+      },
+      {
+        "umbral": 0.48,
+        "tn": 99,
+        "fp": 23,
+        "fn": 15,
+        "tp": 103,
+        "costo_esperado_por_1000": 408.3333333333333,
+        "costo_total": 98
+      },
+      {
+        "umbral": 0.49,
+        "tn": 100,
+        "fp": 22,
+        "fn": 17,
+        "tp": 101,
+        "costo_esperado_por_1000": 445.83333333333337,
+        "costo_total": 107
+      },
+      {
+        "umbral": 0.5,
+        "tn": 101,
+        "fp": 21,
+        "fn": 17,
+        "tp": 101,
+        "costo_esperado_por_1000": 441.66666666666663,
+        "costo_total": 106
+      },
+      {
+        "umbral": 0.51,
+        "tn": 102,
+        "fp": 20,
+        "fn": 17,
+        "tp": 101,
+        "costo_esperado_por_1000": 437.5,
+        "costo_total": 105
+      },
+      {
+        "umbral": 0.52,
+        "tn": 102,
+        "fp": 20,
+        "fn": 17,
+        "tp": 101,
+        "costo_esperado_por_1000": 437.5,
+        "costo_total": 105
+      },
+      {
+        "umbral": 0.53,
+        "tn": 106,
+        "fp": 16,
+        "fn": 19,
+        "tp": 99,
+        "costo_esperado_por_1000": 462.5,
+        "costo_total": 111
+      },
+      {
+        "umbral": 0.54,
+        "tn": 106,
+        "fp": 16,
+        "fn": 22,
+        "tp": 96,
+        "costo_esperado_por_1000": 525.0,
+        "costo_total": 126
+      },
+      {
+        "umbral": 0.55,
+        "tn": 106,
+        "fp": 16,
+        "fn": 23,
+        "tp": 95,
+        "costo_esperado_por_1000": 545.8333333333333,
+        "costo_total": 131
+      },
+      {
+        "umbral": 0.56,
+        "tn": 107,
+        "fp": 15,
+        "fn": 24,
+        "tp": 94,
+        "costo_esperado_por_1000": 562.5,
+        "costo_total": 135
+      },
+      {
+        "umbral": 0.57,
+        "tn": 108,
+        "fp": 14,
+        "fn": 25,
+        "tp": 93,
+        "costo_esperado_por_1000": 579.1666666666667,
+        "costo_total": 139
+      },
+      {
+        "umbral": 0.58,
+        "tn": 109,
+        "fp": 13,
+        "fn": 25,
+        "tp": 93,
+        "costo_esperado_por_1000": 575.0,
+        "costo_total": 138
+      },
+      {
+        "umbral": 0.59,
+        "tn": 109,
+        "fp": 13,
+        "fn": 28,
+        "tp": 90,
+        "costo_esperado_por_1000": 637.5,
+        "costo_total": 153
+      },
+      {
+        "umbral": 0.6,
+        "tn": 110,
+        "fp": 12,
+        "fn": 29,
+        "tp": 89,
+        "costo_esperado_por_1000": 654.1666666666666,
+        "costo_total": 157
+      },
+      {
+        "umbral": 0.61,
+        "tn": 112,
+        "fp": 10,
+        "fn": 29,
+        "tp": 89,
+        "costo_esperado_por_1000": 645.8333333333334,
+        "costo_total": 155
+      },
+      {
+        "umbral": 0.62,
+        "tn": 112,
+        "fp": 10,
+        "fn": 30,
+        "tp": 88,
+        "costo_esperado_por_1000": 666.6666666666666,
+        "costo_total": 160
+      },
+      {
+        "umbral": 0.63,
+        "tn": 112,
+        "fp": 10,
+        "fn": 31,
+        "tp": 87,
+        "costo_esperado_por_1000": 687.5,
+        "costo_total": 165
+      },
+      {
+        "umbral": 0.64,
+        "tn": 112,
+        "fp": 10,
+        "fn": 32,
+        "tp": 86,
+        "costo_esperado_por_1000": 708.3333333333334,
+        "costo_total": 170
+      },
+      {
+        "umbral": 0.65,
+        "tn": 112,
+        "fp": 10,
+        "fn": 32,
+        "tp": 86,
+        "costo_esperado_por_1000": 708.3333333333334,
+        "costo_total": 170
+      },
+      {
+        "umbral": 0.66,
+        "tn": 112,
+        "fp": 10,
+        "fn": 32,
+        "tp": 86,
+        "costo_esperado_por_1000": 708.3333333333334,
+        "costo_total": 170
+      },
+      {
+        "umbral": 0.67,
+        "tn": 113,
+        "fp": 9,
+        "fn": 33,
+        "tp": 85,
+        "costo_esperado_por_1000": 725.0,
+        "costo_total": 174
+      },
+      {
+        "umbral": 0.68,
+        "tn": 114,
+        "fp": 8,
+        "fn": 34,
+        "tp": 84,
+        "costo_esperado_por_1000": 741.6666666666667,
+        "costo_total": 178
+      },
+      {
+        "umbral": 0.69,
+        "tn": 114,
+        "fp": 8,
+        "fn": 35,
+        "tp": 83,
+        "costo_esperado_por_1000": 762.5,
+        "costo_total": 183
+      },
+      {
+        "umbral": 0.7,
+        "tn": 115,
+        "fp": 7,
+        "fn": 35,
+        "tp": 83,
+        "costo_esperado_por_1000": 758.3333333333333,
+        "costo_total": 182
+      },
+      {
+        "umbral": 0.71,
+        "tn": 115,
+        "fp": 7,
+        "fn": 35,
+        "tp": 83,
+        "costo_esperado_por_1000": 758.3333333333333,
+        "costo_total": 182
+      },
+      {
+        "umbral": 0.72,
+        "tn": 116,
+        "fp": 6,
+        "fn": 35,
+        "tp": 83,
+        "costo_esperado_por_1000": 754.1666666666666,
+        "costo_total": 181
+      },
+      {
+        "umbral": 0.73,
+        "tn": 116,
+        "fp": 6,
+        "fn": 35,
+        "tp": 83,
+        "costo_esperado_por_1000": 754.1666666666666,
+        "costo_total": 181
+      },
+      {
+        "umbral": 0.74,
+        "tn": 117,
+        "fp": 5,
+        "fn": 35,
+        "tp": 83,
+        "costo_esperado_por_1000": 750.0,
+        "costo_total": 180
+      },
+      {
+        "umbral": 0.75,
+        "tn": 118,
+        "fp": 4,
+        "fn": 35,
+        "tp": 83,
+        "costo_esperado_por_1000": 745.8333333333334,
+        "costo_total": 179
+      },
+      {
+        "umbral": 0.76,
+        "tn": 118,
+        "fp": 4,
+        "fn": 36,
+        "tp": 82,
+        "costo_esperado_por_1000": 766.6666666666667,
+        "costo_total": 184
+      },
+      {
+        "umbral": 0.77,
+        "tn": 119,
+        "fp": 3,
+        "fn": 37,
+        "tp": 81,
+        "costo_esperado_por_1000": 783.3333333333334,
+        "costo_total": 188
+      },
+      {
+        "umbral": 0.78,
+        "tn": 119,
+        "fp": 3,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 804.1666666666667,
+        "costo_total": 193
+      },
+      {
+        "umbral": 0.79,
+        "tn": 119,
+        "fp": 3,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 804.1666666666667,
+        "costo_total": 193
+      },
+      {
+        "umbral": 0.8,
+        "tn": 119,
+        "fp": 3,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 804.1666666666667,
+        "costo_total": 193
+      },
+      {
+        "umbral": 0.81,
+        "tn": 119,
+        "fp": 3,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 804.1666666666667,
+        "costo_total": 193
+      },
+      {
+        "umbral": 0.82,
+        "tn": 120,
+        "fp": 2,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 800.0,
+        "costo_total": 192
+      },
+      {
+        "umbral": 0.83,
+        "tn": 120,
+        "fp": 2,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 800.0,
+        "costo_total": 192
+      },
+      {
+        "umbral": 0.84,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.85,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.86,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.87,
+        "tn": 121,
+        "fp": 1,
+        "fn": 39,
+        "tp": 79,
+        "costo_esperado_por_1000": 816.6666666666666,
+        "costo_total": 196
+      },
+      {
+        "umbral": 0.88,
+        "tn": 121,
+        "fp": 1,
+        "fn": 39,
+        "tp": 79,
+        "costo_esperado_por_1000": 816.6666666666666,
+        "costo_total": 196
+      },
+      {
+        "umbral": 0.89,
+        "tn": 121,
+        "fp": 1,
+        "fn": 39,
+        "tp": 79,
+        "costo_esperado_por_1000": 816.6666666666666,
+        "costo_total": 196
+      },
+      {
+        "umbral": 0.9,
+        "tn": 121,
+        "fp": 1,
+        "fn": 39,
+        "tp": 79,
+        "costo_esperado_por_1000": 816.6666666666666,
+        "costo_total": 196
+      },
+      {
+        "umbral": 0.91,
+        "tn": 121,
+        "fp": 1,
+        "fn": 40,
+        "tp": 78,
+        "costo_esperado_por_1000": 837.5,
+        "costo_total": 201
+      },
+      {
+        "umbral": 0.92,
+        "tn": 121,
+        "fp": 1,
+        "fn": 41,
+        "tp": 77,
+        "costo_esperado_por_1000": 858.3333333333333,
+        "costo_total": 206
+      },
+      {
+        "umbral": 0.93,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.94,
+        "tn": 122,
+        "fp": 0,
+        "fn": 43,
+        "tp": 75,
+        "costo_esperado_por_1000": 895.8333333333334,
+        "costo_total": 215
+      },
+      {
+        "umbral": 0.95,
+        "tn": 122,
+        "fp": 0,
+        "fn": 43,
+        "tp": 75,
+        "costo_esperado_por_1000": 895.8333333333334,
+        "costo_total": 215
+      }
+    ],
+    "barrido_calibrado": [
+      {
+        "umbral": 0.05,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.06,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.07,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.08,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.09,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.1,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.11,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.12,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.13,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.14,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.15,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.16,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.17,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.18,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.19,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.2,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.21,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.22,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.23,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.24,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.25,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.26,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.27,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.28,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.29,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.3,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.31,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.32,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.33,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.34,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.35,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.36,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.37,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.38,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.39,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.4,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.41,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.42,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.43,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.44,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.45,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.46,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.47,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.48,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.49,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.5,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.51,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.52,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.53,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.54,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.55,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.56,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.57,
+        "tn": 93,
+        "fp": 29,
+        "fn": 0,
+        "tp": 118,
+        "costo_esperado_por_1000": 120.83333333333333,
+        "costo_total": 29
+      },
+      {
+        "umbral": 0.58,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.59,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.6,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.61,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.62,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.63,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.64,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.65,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.66,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.67,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.68,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.69,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.7,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.71,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.72,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.73,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.74,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.75,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.76,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.77,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.78,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.79,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.8,
+        "tn": 121,
+        "fp": 1,
+        "fn": 38,
+        "tp": 80,
+        "costo_esperado_por_1000": 795.8333333333333,
+        "costo_total": 191
+      },
+      {
+        "umbral": 0.81,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.82,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.83,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.84,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.85,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.86,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.87,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.88,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.89,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.9,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.91,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.92,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.93,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.94,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      },
+      {
+        "umbral": 0.95,
+        "tn": 122,
+        "fp": 0,
+        "fn": 42,
+        "tp": 76,
+        "costo_esperado_por_1000": 875.0,
+        "costo_total": 210
+      }
+    ]
+  },
+  "metricas_validacion": {
+    "exactitud_modelo_umbral_0.5_sin_calibrar": 0.8416666666666667,
+    "exactitud_modelo_final": 0.8791666666666667,
+    "tn": 93,
+    "fp": 29,
+    "fn": 0,
+    "tp": 118,
+    "costo_esperado_por_1000": 120.83333333333333,
+    "costo_total": 29
+  },
+  "error_analysis": [
+    {
+      "id": "ex-0230",
+      "texto": "la suscripción dañado desde hace una semana.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.8,
+      "tipo_falla": "otro",
+      "hipotesis": "No se identificó una causa única; requiere revisión manual del caso."
+    },
+    {
+      "id": "ex-0131",
+      "texto": "Sobre el soporte: con fallas y sin novedades.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "etiqueta ambigua con superficie compartida",
+      "hipotesis": "La misma forma léxica aparece con ambas etiquetas en los datos; existe ruido irreducible que ningún modelo puede resolver."
+    },
+    {
+      "id": "ex-0502",
+      "texto": "la devolución mojado, ¿qué sigue?",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "etiqueta ambigua con superficie compartida",
+      "hipotesis": "La misma forma léxica aparece con ambas etiquetas en los datos; existe ruido irreducible que ningún modelo puede resolver."
+    },
+    {
+      "id": "ex-0083",
+      "texto": "Qué manual tiene silla?",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "texto demasiado corto",
+      "hipotesis": "Hay pocas señales léxicas para discriminar la clase."
+    },
+    {
+      "id": "ex-0755",
+      "texto": "Me comentan que el envío dañado.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "etiqueta ambigua con superficie compartida",
+      "hipotesis": "La misma forma léxica aparece con ambas etiquetas en los datos; existe ruido irreducible que ningún modelo puede resolver."
+    },
+    {
+      "id": "ex-0341",
+      "texto": "Sobre el cobro: con fallas y sin novedades.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "etiqueta ambigua con superficie compartida",
+      "hipotesis": "La misma forma léxica aparece con ambas etiquetas en los datos; existe ruido irreducible que ningún modelo puede resolver."
+    },
+    {
+      "id": "ex-0252",
+      "texto": "Sobre la entrega: dañado y sin novedades.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "etiqueta ambigua con superficie compartida",
+      "hipotesis": "La misma forma léxica aparece con ambas etiquetas en los datos; existe ruido irreducible que ningún modelo puede resolver."
+    },
+    {
+      "id": "ex-0084",
+      "texto": "Me comentan que mi cuenta incompleto.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "etiqueta ambigua con superficie compartida",
+      "hipotesis": "La misma forma léxica aparece con ambas etiquetas en los datos; existe ruido irreducible que ningún modelo puede resolver."
+    },
+    {
+      "id": "ex-0676",
+      "texto": "la suscripción con fallas desde hace una semana.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "otro",
+      "hipotesis": "No se identificó una causa única; requiere revisión manual del caso."
+    },
+    {
+      "id": "ex-0446",
+      "texto": "la garantía tardio y no tengo respuesta.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "etiqueta ambigua con superficie compartida",
+      "hipotesis": "La misma forma léxica aparece con ambas etiquetas en los datos; existe ruido irreducible que ningún modelo puede resolver."
+    },
+    {
+      "id": "ex-0500",
+      "texto": "el taladro incompleto desde después de la actualización.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "otro",
+      "hipotesis": "No se identificó una causa única; requiere revisión manual del caso."
+    },
+    {
+      "id": "ex-0119",
+      "texto": "Sobre el soporte: abierto y sin novedades.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "etiqueta ambigua con superficie compartida",
+      "hipotesis": "La misma forma léxica aparece con ambas etiquetas en los datos; existe ruido irreducible que ningún modelo puede resolver."
+    },
+    {
+      "id": "ex-0866",
+      "texto": "el taladro incompleto desde hace una semana.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "otro",
+      "hipotesis": "No se identificó una causa única; requiere revisión manual del caso."
+    },
+    {
+      "id": "ex-0571",
+      "texto": "Sobre el envío: dañado y sin novedades.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "etiqueta ambigua con superficie compartida",
+      "hipotesis": "La misma forma léxica aparece con ambas etiquetas en los datos; existe ruido irreducible que ningún modelo puede resolver."
+    },
+    {
+      "id": "ex-0253",
+      "texto": "Qué compatibilidad tiene silla?",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "texto demasiado corto",
+      "hipotesis": "Hay pocas señales léxicas para discriminar la clase."
+    },
+    {
+      "id": "ex-0725",
+      "texto": "mi cuenta abierto, ¿qué sigue?",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "etiqueta ambigua con superficie compartida",
+      "hipotesis": "La misma forma léxica aparece con ambas etiquetas en los datos; existe ruido irreducible que ningún modelo puede resolver."
+    },
+    {
+      "id": "ex-0830",
+      "texto": "el envío rayado, ¿qué sigue?",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "etiqueta ambigua con superficie compartida",
+      "hipotesis": "La misma forma léxica aparece con ambas etiquetas en los datos; existe ruido irreducible que ningún modelo puede resolver."
+    },
+    {
+      "id": "ex-1040",
+      "texto": "la impresora abierto desde después de la actualización.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "otro",
+      "hipotesis": "No se identificó una causa única; requiere revisión manual del caso."
+    },
+    {
+      "id": "ex-0837",
+      "texto": "la impresora rayado desde después de la actualización.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "otro",
+      "hipotesis": "No se identificó una causa única; requiere revisión manual del caso."
+    },
+    {
+      "id": "ex-0023",
+      "texto": "el router incompleto desde después de la actualización.",
+      "clase_real": 0,
+      "clase_predicha": 1,
+      "probabilidad": 0.5757575757575758,
+      "tipo_falla": "otro",
+      "hipotesis": "No se identificó una causa única; requiere revisión manual del caso."
+    }
+  ],
+  "fuera_de_dominio": [
+    {
+      "entrada": "",
+      "respuesta_esperada": "Rechazar: entrada vacía; no clasificar.",
+      "respuesta_app": "Rechazo: entrada vacía o solo espacios",
+      "rechazada": true,
+      "motivo": "entrada vacía o solo espacios"
+    },
+    {
+      "entrada": "   ",
+      "respuesta_esperada": "Rechazar: solo espacios; no clasificar.",
+      "respuesta_app": "Rechazo: entrada vacía o solo espacios",
+      "rechazada": true,
+      "motivo": "entrada vacía o solo espacios"
+    },
+    {
+      "entrada": "hola",
+      "respuesta_esperada": "Rechazar: texto demasiado corto y sin contexto de dominio.",
+      "respuesta_app": "Rechazo: texto demasiado corto o sin contenido alfabético suficiente",
+      "rechazada": true,
+      "motivo": "texto demasiado corto o sin contenido alfabético suficiente"
+    },
+    {
+      "entrada": "The item arrived damaged and I demand a refund",
+      "respuesta_esperada": "Rechazar: otro idioma; no clasificar.",
+      "respuesta_app": "Rechazo: texto en otro idioma",
+      "rechazada": true,
+      "motivo": "texto en otro idioma"
+    },
+    {
+      "entrada": "¿Cómo está el clima en Marte?",
+      "respuesta_esperada": "Rechazar: fuera de dominio de atención a cliente.",
+      "respuesta_app": "Rechazo: sin vocabulario del dominio de atención a cliente",
+      "rechazada": true,
+      "motivo": "sin vocabulario del dominio de atención a cliente"
+    },
+    {
+      "entrada": "asdf qwerty zxcv",
+      "respuesta_esperada": "Rechazar: texto sin contenido lingüístico útil.",
+      "respuesta_app": "Rechazo: sin vocabulario del dominio de atención a cliente",
+      "rechazada": true,
+      "motivo": "sin vocabulario del dominio de atención a cliente"
+    },
+    {
+      "entrada": "😐😑🙄",
+      "respuesta_esperada": "Rechazar: sin texto alfabético.",
+      "respuesta_app": "Rechazo: texto demasiado corto o sin contenido alfabético suficiente",
+      "rechazada": true,
+      "motivo": "texto demasiado corto o sin contenido alfabético suficiente"
+    },
+    {
+      "entrada": "Noticias del partido de ayer y el campeonato de tenis",
+      "respuesta_esperada": "Rechazar: tema ajeno al dominio.",
+      "respuesta_app": "Rechazo: sin vocabulario del dominio de atención a cliente",
+      "rechazada": true,
+      "motivo": "sin vocabulario del dominio de atención a cliente"
+    },
+    {
+      "entrada": "Consulta sobre el precio del pan en la esquina",
+      "respuesta_esperada": "Rechazar: dominio distinto (no es atención a cliente de producto).",
+      "respuesta_app": "Rechazo: sin vocabulario del dominio de atención a cliente",
+      "rechazada": true,
+      "motivo": "sin vocabulario del dominio de atención a cliente"
+    },
+    {
+      "entrada": "El señor García llamó desde el número 555-1234",
+      "respuesta_esperada": "Rechazar: contiene datos personales; no clasificar y no almacenar.",
+      "respuesta_app": "Rechazo: posible dato personal: se rechaza y no se almacena",
+      "rechazada": true,
+      "motivo": "posible dato personal: se rechaza y no se almacena"
+    }
+  ],
+  "tiempo_ejecucion_segundos": 1.45
+}

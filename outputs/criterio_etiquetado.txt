@@ -1,0 +1,22 @@
+CRITERIO PARA ETIQUETAR LA SEGUNDA MUESTRA
+
+Escribe 1 en tu_etiqueta si el mensaje es una QUEJA:
+- Describe un problema real: daño, retraso, cobro incorrecto, falla, falta de respuesta o entrega incompleta.
+- Además pide una solución, reembolso, aclaración correctiva o una respuesta al problema.
+- Marcadores típicos: "llegó dañado", "no funciona", "nadie responde", "sin novedades", "no tengo respuesta", "me cobraron", "es inaceptable", "quiero un reembolso".
+- La frase "No es una queja, pero..." no cambia la etiqueta si el contenido describe un problema y pide solución.
+
+Escribe 0 en tu_etiqueta si el mensaje es una CONSULTA:
+- Pide información, precio, plazo, disponibilidad, horario, manual o un trámite.
+- No exige corregir un problema; solo quiere saber algo.
+- Marcadores típicos: "¿Cuál es...?", "quisiera saber", "cómo puedo", "dónde puedo", "información sobre", "precio", "horario", "características".
+
+Si el mensaje mezcla ambas intenciones:
+- Decido por la intención dominante.
+- Si pide explicación o solución por un problema, etiqueto 1.
+- Si solo pide datos, etiqueto 0.
+
+Reglas adicionales:
+- Ignoro faltas de ortografía y tildes; no cambian la clase.
+- Si dudo, elijo la clase que mejor capture la intención operativa y escribo "dudoso" en nota.
+- No consulto data/dev.csv ni ninguna etiqueta existente mientras etiqueto.

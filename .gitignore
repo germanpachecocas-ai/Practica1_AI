@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.streamlit/secrets.toml
+*.log
+.DS_Store
+
+outputs/demo_practica1*.mp4
+outputs/demo_practica1*.webm
+outputs/demo_timestamps*.json
+outputs/guion_video.txt

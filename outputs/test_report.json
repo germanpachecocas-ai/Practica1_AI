@@ -1,0 +1,55 @@
+{
+  "estado": "corrida final única sobre prueba; sin ajustes posteriores",
+  "correccion_declarada": "La versión original está en outputs/version_original/: usaba clase mayoritaria fija 0 y datos con duplicados. Aquí el baseline se deriva de entrenamiento y la prueba es una versión regenerada sin textos repetidos.",
+  "test_sha256": "e9d89e128d981641e345795dd90418a281c623a4b9e90a89ed61a554f84834c1",
+  "n": 145,
+  "decision_congelada": {
+    "umbral": 0.57,
+    "costos": {
+      "falso_positivo": 1,
+      "falso_negativo": 5
+    },
+    "clase_positiva": "queja",
+    "calibracion": "isotónica",
+    "modelo": "densa_tfidf_v1",
+    "congelado_en": "validación; prueba no utilizada",
+    "max_features": 785,
+    "semilla": 42
+  },
+  "baselines_test": {
+    "clase_mayoritaria": {
+      "exactitud": 0.5103448275862069,
+      "tn": 74,
+      "fp": 0,
+      "fn": 71,
+      "tp": 0,
+      "costo_esperado_por_1000": 2448.275862068965,
+      "costo_total": 355
+    },
+    "regla_palabras_clave": {
+      "exactitud": 0.6275862068965518,
+      "tn": 55,
+      "fp": 19,
+      "fn": 35,
+      "tp": 36,
+      "costo_esperado_por_1000": 1337.9310344827586,
+      "costo_total": 194
+    }
+  },
+  "modelo_final": {
+    "exactitud": 0.8344827586206897,
+    "tn": 55,
+    "fp": 19,
+    "fn": 5,
+    "tp": 66,
+    "costo_esperado_por_1000": 303.44827586206895,
+    "costo_total": 44
+  },
+  "calibracion_test": {
+    "metodo": "isotónica",
+    "ece_sin_calibrar": 0.07623364218699757,
+    "ece_calibrada": 0.07288500695454746,
+    "mejora_ece": 0.0033486352324501173
+  },
+  "tiempo_total_segundos": 0.017
+}
